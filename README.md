@@ -337,6 +337,8 @@ same split. If Gemma zero-shot is close to the trained head, Route B is enough; 
 - `video_train/`: video LoRA pipeline on MLX: datasets and manifests, evals, training, and the
   per-request video adapter (`video_train/adapters.py`). Data lives on an external drive
   (`OPENJEV_VIDEO_DATA`); `python -m video_train.models` stages model weights from it.
+- `video_train/vdm_*.py`, `video_train/qwen3vl.py`: the video decision model, Qwen3-VL-4B with a LoRA
+  on the language model (splits, data, training, eval; plan and results in `docs/video-decision-model-plan.md`).
 - `demo/doom/`: Doom in the terminal, the server picks every action (`make doom`).
 - `models/`: downloaded weights (git-ignored).
 
