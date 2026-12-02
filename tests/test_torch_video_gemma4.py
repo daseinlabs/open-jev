@@ -1,4 +1,5 @@
 """Video prefill on a tiny random Gemma 4 multimodal model (no downloads)."""
+import inspect
 import unittest
 
 import torch
@@ -50,10 +51,13 @@ class TorchVideoGemma4Tests(unittest.TestCase):
                 'pixel_values': torch.rand(n_frames, side * side, PATCH * PATCH * 3), 'position_ids': pos}
 
     def hf(self, enc, extra=()):
+        pv, pos = enc['pixel_values'], enc['position_ids']
+        if 'num_frames_per_video' in inspect.signature(self.engine.model.model.get_video_features).parameters:
+            video = dict(pixel_values_videos=pv, video_position_ids=pos, num_frames_per_video=torch.tensor([len(pv)]))
+        else:
+            video = dict(pixel_values_videos=pv[None], video_position_ids=pos[None])
         with torch.inference_mode():
-            return self.engine.model(input_ids=torch.tensor([enc['input_ids'] + list(extra)]),
-                                     pixel_values_videos=enc['pixel_values'][None],
-                                     video_position_ids=enc['position_ids'][None]).logits[0]
+            return self.engine.model(input_ids=torch.tensor([enc['input_ids'] + list(extra)]), **video).logits[0]
 
     def test_matches_hf_forward_for_any_chunking(self):
         enc = self.inputs(3)

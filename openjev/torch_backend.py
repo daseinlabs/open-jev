@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+import inspect
 
 
 class TorchBackend:
@@ -183,7 +184,12 @@ class TorchBackend:
                 for pv, pos in zip(pixel_values.split(frame_batch), position_ids.split(frame_batch)):
                     pv, pos = pv.to(self.device, self.vision_dtype), pos.to(self.device)
                     if self.frame_mode == "video":
-                        out = self.model.model.get_video_features(pv[None], pos[None], return_dict=True)
+                        gvf = self.model.model.get_video_features
+                        if "num_frames_per_video" in inspect.signature(gvf).parameters:
+                            # newer transformers: frames flat on one axis, counts given per video
+                            out = gvf(pv, pos, num_frames_per_video=torch.tensor([len(pv)]), return_dict=True)
+                        else:
+                            out = gvf(pv[None], pos[None], return_dict=True)
                     else:
                         out = self.model.model.get_image_features(pv, pos, return_dict=True)
                     feats.append(torch.cat(out.pooler_output).reshape(len(pv), -1, out.pooler_output[0].shape[-1]))

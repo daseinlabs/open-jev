@@ -17,6 +17,12 @@ try:
 except ImportError:
     HAVE_TORCH = False
 
+try:
+    import scipy  # noqa: F401  (fit_temperature uses scipy.optimize)
+    HAVE_SCIPY = True
+except ImportError:
+    HAVE_SCIPY = False
+
 
 def _rows(n_videos=40, per_video=3, T_true=2.0, seed=0):
     """Rows whose probabilities are softmax(z * T_true): calibrated at T = T_true."""
@@ -70,7 +76,7 @@ class FoldTests(unittest.TestCase):
         self.assertEqual(len(h), 100)
 
 
-@unittest.skipUnless(HAVE_MLX, "needs mlx")
+@unittest.skipUnless(HAVE_MLX and HAVE_SCIPY, "needs mlx and scipy")
 class TemperatureTests(unittest.TestCase):
     def test_fit_recovers_the_overconfidence(self):
         rows = _rows(n_videos=800, T_true=2.0)
