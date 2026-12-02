@@ -1,4 +1,5 @@
 """Step 8: each run changes one setting against s7_A, and the decision rule against s7_A."""
+import os
 import unittest
 from unittest import mock
 
@@ -38,8 +39,8 @@ class ScaleTests(unittest.TestCase):
 
     def test_step7_checkpoints_unchanged(self):
         self.assertEqual(distill.ckpt_dir("x"), distill.storage.path("checkpoints", "step7", "x"))
-        self.assertTrue(scale.adapter_dir(scale.S7).endswith("checkpoints/step7/" + scale.S7))
-        self.assertTrue(scale.adapter_dir("s8_A_r32").endswith("checkpoints/step8/s8_A_r32"))
+        self.assertTrue(scale.adapter_dir(scale.S7).endswith(os.path.join("checkpoints", "step7", scale.S7)))
+        self.assertTrue(scale.adapter_dir("s8_A_r32").endswith(os.path.join("checkpoints", "step8", "s8_A_r32")))
 
     def test_verdict(self):
         s7 = _rows([True] * 50 + [False] * 150)

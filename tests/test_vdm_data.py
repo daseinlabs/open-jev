@@ -1,7 +1,11 @@
 import random
+import unittest
 
-from video_train.vdm_data import kind, norm_id, pack, parse_span, sample, turns
-from video_train.vdm_eval import iou
+try:
+    from video_train.vdm_data import kind, norm_id, pack, parse_span, sample, turns
+    from video_train.vdm_eval import iou
+except ImportError:  # video_train.qwen3vl needs mlx (Apple silicon)
+    raise unittest.SkipTest("needs mlx")
 
 
 def test_turn_formats():
