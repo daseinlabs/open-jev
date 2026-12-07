@@ -253,6 +253,30 @@ annotations on Zenodo 7431011, raw videos by request; licence not stated, resear
 - **Main adapter from 2026-11-22: `stageB_ep1`** (`<DATA_ROOT>/vdm/checkpoints/stageB_ep1`),
   used for stages 7 and 8. Watch LLaVA-Video and Charades-STA, which both slipped ~2.5 points.
 
+### Size ladder: Qwen3-VL-2B (decided 2026-11-26)
+Why: the frozen-SigLIP 2 route stays far below the fine-tuned VLM. Bake-off probe 47.4% dev /
+32.3% bench (text only 43.5% / 32.2%); the SigLIP 2 cross-encoder (Kaggle T4, 2026-11-24) 43.6% dev
+/ 31.1% bench, with shuffled video 40.5% (it reads the video but its text side is weaker than text
+only). Results in `runs/kaggle_cross_encoder/` until copied to the drive. A 70% average needs a
+model that reads language, so the next question is how small a fine-tuned VLM can be and stay
+above it.
+- **Model:** `Qwen/Qwen3-VL-2B-Instruct@8964489` (bf16, 4.3 GB), converted locally with `mlx_vlm
+  convert` (8-bit, group 64, as the 4B). Same family, processor files and prompt format as the 4B;
+  the converter's extra `processor_config.json` was removed (this transformers cannot read it).
+  Chosen over Qwen3.5-2B: published MVBench (short clips, closest to our sets) 64.5 vs 64.9; Qwen3.5's
+  lead is long video and thinking mode, neither used here.
+- **Recipe: the 4B's, unchanged:** Stage A on `train_mix.jsonl` then Stage B on `stageB_mix.jsonl`
+  from the Stage A adapter, same rank / alpha / learning rates / frames / tokens.
+  `vdm_train train --model 2b --tag stageA_2b`, then `--model 2b --tag stageB_2b --mix
+  vdm/manifests/stageB_mix.jsonl --lr 5e-5 --init-adapter <DATA_ROOT>/vdm/checkpoints/stageA_2b`;
+  eval with `vdm_eval run --model 2b`.
+- **Smoke (2026-11-26, two local Perception Test clips):** loads (tied embeddings), scores a
+  question, 2 LoRA steps (finite loss, 196 layers / 392 tensors), adapter saved by the training path
+  and installed by the eval path. Peak 10.8 GB with two copies of the model loaded. Seconds per
+  video not measured yet: first real steps on the drive will show it.
+- **Before the first run:** copy `models/Qwen3-VL-2B-Instruct` and `models/Qwen3-VL-2B-Instruct-mlx-8bit`
+  to `<DATA_ROOT>/models/` (train and eval read the processor files from the drive).
+
 ### Stage 7: calibration and decision API
 Temperature per task type; the `openjev decision` contract for video.
 

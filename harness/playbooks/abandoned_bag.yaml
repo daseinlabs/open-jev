@@ -1,0 +1,102 @@
+# Abandoned-bag playbook (docs/harness-plan.md §1). One source of truth for the question
+# templates: the harness CLI validates against it, the investigator skill renders it, and Stage C
+# generates its training and eval questions from it (video_train/cctv_data.py), word for word.
+#
+# Every template asks about the boxed target only and ends with `unclear`. Options are shown
+# in this order, lettered A, B, C ... Slots ({zone}, {upper} ...) come from the camera map or the
+# vocabularies below, never free text.
+#
+# v1 (2026-12-01): T2 (attended) and T10 (return to bag) are retired. MEVA boxes exist only
+# during annotated activities, so "walks away / stays / comes back" is decided by PIPE + code
+# (track distance to the bag over time), confirmed by T5. See the plan's decisions log.
+
+playbook: abandoned_bag
+version: 1
+tau: 0.80            # use an answer only if its top option is not `unclear` and p >= tau
+max_watch_calls: 40
+max_open_branches: 3
+attended_radius_boxes: 2.0   # code: a person within 2 bag-box widths attends the bag
+static_s: 90                 # PIPE trigger: bag static this long
+unattended_s: 60             # ... with nobody within the radius this long
+return_window_s: {facility: 600, shop: 900}
+
+templates:
+  T1:
+    name: object_kind
+    question: "What is the boxed object?"
+    options: ["a bag or luggage", "another object", "unclear"]
+    view: target
+    frames: 4
+  T3:
+    name: bag_present
+    question: "Is there a bag inside the box?"
+    options: ["a bag is there", "no bag is there", "unclear"]
+    view: target
+    frames: 2
+  T4:
+    name: bag_arrival
+    question: "How does the bag inside the box get there?"
+    options: ["a person puts it down", "it is already there from the start",
+              "a person drops it or it falls", "it is pushed or rolled there", "unclear"]
+    view: target
+    frames: 16
+  T5:
+    name: person_with_bag
+    question: "What does the boxed person do with the bag or object they handle?"
+    options: ["puts it down", "picks it up", "hands it to another person", "keeps carrying it", "unclear"]
+    view: target
+    frames: 16
+  T6:
+    name: describe_person
+    # one question per attribute; options = that attribute's vocabulary + unclear
+    question: "Which best describes the boxed person's {attribute_text}?"
+    attributes:
+      upper_colour: {text: "upper-body clothing colour", vocab: colour}
+      lower_colour: {text: "lower-body clothing colour", vocab: colour}
+      upper_type: {text: "upper-body clothing", vocab: upper_type}
+      lower_type: {text: "lower-body clothing", vocab: lower_type}
+      carry: {text: "carried item", vocab: carry}
+      headwear: {text: "headwear", vocab: headwear}
+    view: target
+    frames: 4
+  T7:
+    name: description_match
+    question: "Does the boxed person match this description: {upper_colour} {upper_type}, {lower_colour} {lower_type}, carrying {carry}?"
+    options: ["matches", "does not match", "unclear"]
+    view: target
+    frames: 4
+  T8:
+    name: person_place
+    question: "What does the boxed person do at {zone}?"
+    options: ["goes in through {zone}", "comes out through {zone}", "unclear"]
+    view: scene
+    frames: 16
+  T9:
+    name: person_person
+    question: "Does the boxed person interact with another person?"
+    options: ["hands over an object", "receives an object", "talks with someone without an exchange",
+              "no interaction with another person", "unclear"]
+    view: target
+    frames: 16
+
+vocab:
+  colour: ["black", "white", "grey", "red", "blue", "green", "yellow or orange", "brown or beige",
+           "pink or purple", "patterned or multi-colour"]
+  upper_type: ["t-shirt or short sleeves", "long sleeves or jumper", "jacket or coat"]
+  lower_type: ["trousers", "shorts", "skirt or dress"]
+  carry: ["nothing", "a backpack", "a handbag or shoulder bag", "a suitcase or rolling bag", "another object"]
+  headwear: ["none", "a hat or cap", "a hood", "a headscarf"]
+
+# Decision rules (the investigator applies them; code enforces the limits above).
+rules:
+  R1: "T1 = another object -> close FALSE_ALARM"
+  R2: "a person stays within attended_radius_boxes of the bag (code), and T5 on them is not 'puts it down' then leaving -> close ATTENDED"
+  R3: "T4 = already there and timesearch reaches the start of retained footage, or no person track at the appearance time -> ESCALATE medium (owner unknown)"
+  R4: "T5 = hands it to another person -> the receiver becomes the new owner subject"
+  R5: "T7 = does not match -> drop the candidate; matches -> keep; >= 2 kept after a distinguishing T6 -> human tap"
+  R6: "owner's track ends at a zone of kind facility/shop (code) and T8 = goes in -> LOW_RISK_PENDING with return_window_s"
+  R7: "owner sighting back at the bag (code) and T5 = picks it up -> close RESOLVED_OWNER_RETURNED"
+  R8: "owner crosses a one_way edge towards landside -> ESCALATE high"
+  R9: "no candidate survives within the walking window + 60 s slack -> ESCALATE medium (owner lost)"
+  R10: "a condition expires -> ESCALATE medium"
+  R11: "another person picks the bag up (T5 = picks it up, person is not the owner) -> ESCALATE high"

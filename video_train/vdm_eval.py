@@ -4,7 +4,7 @@
     python -m video_train.vdm_eval run --set nextqa_dev --limit 50 --tag smoke --adapter <checkpoint dir>
     python -m video_train.vdm_eval report --tag stageA_ep1  # summary.md + history entry
 
-Qwen3-VL-4B with a trained LoRA only (``--adapter``, required): a LoRA saved by
+Qwen3-VL-4B (``--model 2b``: Qwen3-VL-2B) with a trained LoRA only (``--adapter``, required): a LoRA saved by
 ``adapters.save_adapter``, installed as served (``adapters.install_adapter``, forced on).
 
 Sets: the in-domain dev sets and the never-trained-on benchmarks of ``vdm_data`` (test sets are
@@ -36,7 +36,8 @@ from .history import log_run
 from .models import local_model, store_path
 from .vdm_data import BENCH, DEV, YES, NO, kind, load_row_video, parse_span, rows, turns
 
-MLX8 = "Qwen3-VL-4B-Instruct-mlx-8bit"
+MODELS = {"4b": "Qwen3-VL-4B-Instruct-mlx-8bit", "2b": "Qwen3-VL-2B-Instruct-mlx-8bit"}  # --model
+MLX8 = MODELS["4b"]
 MAX_TOKENS = 24
 SETS = {**DEV, **BENCH}
 OUT = ("vdm", "results", "stage1")
@@ -79,16 +80,14 @@ def finish(r, k, res):
 
 
 class Qwen:
-    """Qwen3-VL-4B: the prompt up to the last video token is cached once per video."""
+    """Qwen3-VL (4B by default): the prompt up to the last video token is cached once per video."""
 
-    name = MLX8
-
-    def __init__(self, tokens, model=None, inp=None):
+    def __init__(self, tokens, model=None, inp=None, name=MLX8):
         from . import qwen3vl as q3
-        self.q3 = q3
-        self.inp = inp or q3.Inputs(store_path(MLX8), tokens)
+        self.q3, self.name = q3, name
+        self.inp = inp or q3.Inputs(store_path(name), tokens)
         self.yes_no = single_ids(self.inp.tok, (YES, NO))
-        self.model = model or q3.load_model(local_model(MLX8))
+        self.model = model or q3.load_model(local_model(name))
 
     def start(self, video, r0):
         self.video = video
@@ -114,7 +113,7 @@ class Qwen:
 def run(args):
     storage.require_root()
     tag = args.tag
-    cfg = {"model": Qwen.name, "adapter": args.adapter, "frames": args.frames, "tokens": args.tokens}
+    cfg = {"model": MODELS[args.model], "adapter": args.adapter, "frames": args.frames, "tokens": args.tokens}
     cfg_path = out(tag, "run.json")
     if os.path.exists(cfg_path):
         if (prev := json.load(open(cfg_path))) != cfg:
@@ -125,7 +124,7 @@ def run(args):
     awake = storage.keep_awake()
     names = list(SETS) if args.set == "all" else args.set.split(",")
     from .adapters import adapter_scope, install_adapter
-    b = Qwen(args.tokens)
+    b = Qwen(args.tokens, name=MODELS[args.model])
     print(f"adapter on {install_adapter(b.model, 'video', args.adapter)} layers", flush=True)
     with adapter_scope("video"):
         for name in names:
@@ -212,6 +211,7 @@ def main(argv=None):
         p = sub.add_parser(n)
         p.add_argument("--tag", required=True)
     r = sub.choices["run"]
+    r.add_argument("--model", choices=MODELS, default="4b", help="Qwen3-VL size (the adapter must match)")
     r.add_argument("--adapter", required=True, help="LoRA directory (adapters.save_adapter format)")
     r.add_argument("--set", required=True, help=f"all, or comma-separated from: {', '.join(SETS)}")
     r.add_argument("--frames", type=int, default=16)

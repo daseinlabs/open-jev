@@ -1,0 +1,598 @@
+{"outfit": "0001O002", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0001O003", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "another object", "headwear": "none"}
+{"outfit": "0002O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0002O010", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0002O011", "upper_colour": "black", "lower_colour": "grey", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a backpack", "headwear": "a hood"}
+{"outfit": "0002O013", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0002O016", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0003O006", "upper_colour": "red", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0003O008", "upper_colour": "white", "lower_colour": "pink or purple", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0003O020", "upper_colour": "red", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0003O024", "upper_colour": "red", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0003O025", "upper_colour": "red", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0003O028", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0004O003", "upper_colour": "pink or purple", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0004O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "another object", "headwear": "none"}
+{"outfit": "0004O007", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0004O009", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0004O013", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0005O005", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a suitcase or rolling bag", "headwear": "unclear"}
+{"outfit": "0005O013", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0005O020", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0005O025", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0006O007", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0007O004", "upper_colour": "grey", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0007O011", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0007O014", "upper_colour": "grey", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0007O016", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0007O018", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0007O021", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0008O003", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0008O009", "upper_colour": "black", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0008O016", "upper_colour": "black", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0008O018", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0009O004", "upper_colour": "grey", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0009O007", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0009O008", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0009O009", "upper_colour": "yellow or orange", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0009O010", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0009O012", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0009O013", "upper_colour": "blue", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0009O018", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0009O019", "upper_colour": "unclear", "lower_colour": "brown or beige", "upper_type": "unclear", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0010O004", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0010O010", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0010O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0010O017", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0010O022", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0010O025", "upper_colour": "black", "lower_colour": "green", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0011O003", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0011O007", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0011O009", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0011O011", "upper_colour": "green", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0011O015", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0012O002", "upper_colour": "black", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0012O004", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0013O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0013O006", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0013O011", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0013O012", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0013O014", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0013O016", "upper_colour": "red", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0013O020", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "skirt or dress", "carry": "unclear", "headwear": "none"}
+{"outfit": "0014O004", "upper_colour": "black", "lower_colour": "patterned or multi-colour", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0014O010", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0014O016", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0014O022", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0015O004", "upper_colour": "green", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "unclear"}
+{"outfit": "0015O010", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0015O013", "upper_colour": "blue", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "a headscarf"}
+{"outfit": "0015O015", "upper_colour": "grey", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0016O004", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0016O009", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0016O014", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0016O019", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0016O022", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0017O004", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0017O007", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0017O013", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0017O017", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0017O020", "upper_colour": "brown or beige", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0017O021", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0018O004", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0018O007", "upper_colour": "red", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0018O013", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0018O014", "upper_colour": "brown or beige", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0018O016", "upper_colour": "red", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0018O018", "upper_colour": "red", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0018O022", "upper_colour": "brown or beige", "lower_colour": "red", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0019O003", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0019O004", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0019O018", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "unclear", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0020O004", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0020O015", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0020O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0022O003", "upper_colour": "pink or purple", "lower_colour": "pink or purple", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0022O009", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0022O014", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "unclear"}
+{"outfit": "0022O015", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0022O018", "upper_colour": "pink or purple", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0022O022", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0023O005", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0023O008", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a backpack", "headwear": "a hat or cap"}
+{"outfit": "0023O011", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "a hat or cap"}
+{"outfit": "0023O014", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0023O021", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0024O005", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0024O011", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0024O012", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0024O014", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0024O015", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0024O020", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0025O005", "upper_colour": "red", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "a hat or cap"}
+{"outfit": "0025O012", "upper_colour": "black", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0025O013", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0025O015", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0025O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0025O021", "upper_colour": "red", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0025O022", "upper_colour": "red", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0026O001", "upper_colour": "green", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a suitcase or rolling bag", "headwear": "none"}
+{"outfit": "0026O015", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0026O018", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0027O004", "upper_colour": "red", "lower_colour": "white", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0027O013", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0027O014", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0027O016", "upper_colour": "red", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "a hood"}
+{"outfit": "0027O018", "upper_colour": "red", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0027O022", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0028O002", "upper_colour": "green", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0028O010", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0028O011", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0028O016", "upper_colour": "grey", "lower_colour": "grey", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0029O001", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0029O002", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0030O003", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0030O009", "upper_colour": "blue", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0030O010", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0030O015", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0030O020", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0031O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0031O013", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0031O014", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0031O018", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0032O003", "upper_colour": "blue", "lower_colour": "blue", "upper_type": "unclear", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0032O008", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0032O009", "upper_colour": "blue", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "unclear", "carry": "nothing", "headwear": "none"}
+{"outfit": "0032O010", "upper_colour": "blue", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0032O012", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "unclear", "lower_type": "unclear", "carry": "nothing", "headwear": "none"}
+{"outfit": "0032O016", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0033O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0033O013", "upper_colour": "white", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0033O014", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0033O015", "upper_colour": "black", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0033O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0033O018", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0033O020", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0034O005", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0034O014", "upper_colour": "grey", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0034O015", "upper_colour": "grey", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0034O017", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0034O020", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0035O003", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0035O009", "upper_colour": "blue", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0036O008", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0036O011", "upper_colour": "white", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0037O004", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0037O010", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0037O015", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0037O017", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0037O020", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0037O024", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0038O004", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0038O013", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0038O016", "upper_colour": "blue", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0038O019", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0038O022", "upper_colour": "black", "lower_colour": "white", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0039O001", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0039O003", "upper_colour": "grey", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0039O014", "upper_colour": "grey", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0039O019", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0040O002", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0040O011", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0040O012", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0040O014", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0040O015", "upper_colour": "red", "lower_colour": "black", "upper_type": "unclear", "lower_type": "skirt or dress", "carry": "unclear", "headwear": "none"}
+{"outfit": "0041O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0041O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0041O017", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0041O019", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0041O024", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0041O027", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "unclear", "lower_type": "skirt or dress", "carry": "unclear", "headwear": "none"}
+{"outfit": "0042O004", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0042O011", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0042O012", "upper_colour": "black", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0042O014", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0042O015", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0042O018", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0043O002", "upper_colour": "grey", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0043O011", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0043O012", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0043O016", "upper_colour": "grey", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "unclear", "carry": "unclear", "headwear": "a hood"}
+{"outfit": "0044O001", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0044O002", "upper_colour": "brown or beige", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0044O012", "upper_colour": "brown or beige", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0044O013", "upper_colour": "white", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0044O017", "upper_colour": "brown or beige", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0044O020", "upper_colour": "blue", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0045O004", "upper_colour": "black", "lower_colour": "red", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0046O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "another object", "headwear": "a hat or cap"}
+{"outfit": "0046O012", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0047O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0047O013", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0047O015", "upper_colour": "patterned or multi-colour", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0047O016", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0047O018", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0047O023", "upper_colour": "black", "lower_colour": "blue", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0048O004", "upper_colour": "pink or purple", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0048O013", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0048O014", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0048O019", "upper_colour": "pink or purple", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0048O023", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0049O002", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0049O007", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0049O011", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0049O014", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0049O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0049O019", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0050O012", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0050O015", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0050O017", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0050O018", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0051O003", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0051O004", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0051O010", "upper_colour": "blue", "lower_colour": "brown or beige", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0051O011", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0051O015", "upper_colour": "unclear", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0052O001", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0052O005", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0052O008", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0053O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0053O012", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0053O016", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0053O019", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0054O004", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0054O013", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0054O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0054O020", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0054O024", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0055O004", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0055O007", "upper_colour": "grey", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0055O010", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0055O021", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0055O022", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "unclear", "carry": "another object", "headwear": "a hat or cap"}
+{"outfit": "0056O001", "upper_colour": "grey", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0056O009", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0056O011", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0056O014", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0057O003", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0057O010", "upper_colour": "brown or beige", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0057O012", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0057O015", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0057O018", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0058O002", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0058O009", "upper_colour": "blue", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0059O004", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0059O011", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0059O012", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0059O014", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0059O016", "upper_colour": "brown or beige", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0059O020", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0060O021", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0061O002", "upper_colour": "patterned or multi-colour", "lower_colour": "patterned or multi-colour", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0061O012", "upper_colour": "grey", "lower_colour": "brown or beige", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a backpack", "headwear": "unclear"}
+{"outfit": "0061O020", "upper_colour": "red", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "another object", "headwear": "none"}
+{"outfit": "0061O026", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0062O003", "upper_colour": "brown or beige", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0062O008", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0062O010", "upper_colour": "red", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0062O012", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0062O013", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0062O018", "upper_colour": "patterned or multi-colour", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0062O019", "upper_colour": "patterned or multi-colour", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0063O004", "upper_colour": "pink or purple", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0063O011", "upper_colour": "grey", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0063O013", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0063O022", "upper_colour": "red", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hood"}
+{"outfit": "0064O009", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0064O012", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0064O013", "upper_colour": "blue", "lower_colour": "brown or beige", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0064O018", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0064O021", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0065O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0065O012", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "skirt or dress", "carry": "unclear", "headwear": "none"}
+{"outfit": "0065O013", "upper_colour": "patterned or multi-colour", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0065O014", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0065O018", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0065O021", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0065O022", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0066O004", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0066O012", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "a backpack", "headwear": "unclear"}
+{"outfit": "0066O013", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0066O015", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0066O017", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0066O021", "upper_colour": "red", "lower_colour": "brown or beige", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a backpack", "headwear": "a hat or cap"}
+{"outfit": "0067O002", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0067O003", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0067O006", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0067O009", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0067O015", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0068O003", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0068O004", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0068O016", "upper_colour": "green", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0068O017", "upper_colour": "grey", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0068O020", "upper_colour": "red", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0068O022", "upper_colour": "red", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0068O025", "upper_colour": "grey", "lower_colour": "red", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0068O026", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0070O002", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0070O010", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0070O011", "upper_colour": "white", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0070O012", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0070O013", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0070O016", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0070O019", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0072O002", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0072O009", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "skirt or dress", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0072O011", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0072O014", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0072O017", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0074O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0074O009", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0074O014", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0075O005", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0075O012", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0075O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0075O017", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0076O006", "upper_colour": "yellow or orange", "lower_colour": "blue", "upper_type": "unclear", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0076O007", "upper_colour": "black", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0076O017", "upper_colour": "white", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0076O018", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0076O023", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0076O026", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0077O005", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0077O006", "upper_colour": "yellow or orange", "lower_colour": "blue", "upper_type": "unclear", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0077O010", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0077O019", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0077O026", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0078O005", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0078O018", "upper_colour": "black", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0078O019", "upper_colour": "green", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0078O026", "upper_colour": "unclear", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "another object", "headwear": "a hood"}
+{"outfit": "0078O030", "upper_colour": "black", "lower_colour": "grey", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0079O004", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a suitcase or rolling bag", "headwear": "unclear"}
+{"outfit": "0079O015", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0079O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0079O019", "upper_colour": "brown or beige", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0079O021", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0080O003", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0081O004", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0081O007", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0082O003", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0082O013", "upper_colour": "blue", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0082O018", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0082O019", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0082O022", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0082O023", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0083O004", "upper_colour": "red", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0083O009", "upper_colour": "red", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0083O010", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0083O012", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0083O015", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0083O016", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0084O008", "upper_colour": "grey", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0084O014", "upper_colour": "grey", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0084O020", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0084O021", "upper_colour": "grey", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0084O023", "upper_colour": "grey", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0084O026", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a backpack", "headwear": "a hat or cap"}
+{"outfit": "0084O027", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0085O004", "upper_colour": "pink or purple", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0085O012", "upper_colour": "white", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0085O013", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0085O014", "upper_colour": "yellow or orange", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0085O015", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0085O017", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0086O009", "upper_colour": "blue", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0086O019", "upper_colour": "blue", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0086O021", "upper_colour": "blue", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0086O023", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0087O008", "upper_colour": "blue", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0087O010", "upper_colour": "blue", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0087O011", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0087O016", "upper_colour": "blue", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0087O020", "upper_colour": "blue", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0088O001", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0088O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0088O012", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "unclear"}
+{"outfit": "0088O013", "upper_colour": "black", "lower_colour": "white", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0088O015", "upper_colour": "yellow or orange", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "a hat or cap"}
+{"outfit": "0088O018", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0088O025", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0089O008", "upper_colour": "grey", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0089O013", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0089O014", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0089O020", "upper_colour": "unclear", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0089O025", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0090O005", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0090O011", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0090O012", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0090O018", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0090O023", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0090O029", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0091O005", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "a hat or cap"}
+{"outfit": "0091O010", "upper_colour": "brown or beige", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0091O017", "upper_colour": "blue", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0091O019", "upper_colour": "blue", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0091O021", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0091O027", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0092O004", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0092O009", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0092O014", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0092O019", "upper_colour": "unclear", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0092O023", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0093O002", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0093O008", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0093O011", "upper_colour": "red", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0093O013", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0094O004", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0094O010", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0094O014", "upper_colour": "black", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0094O016", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0095O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0095O008", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0095O014", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0095O016", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0096O004", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0096O015", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0096O019", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0096O020", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0097O004", "upper_colour": "white", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0097O014", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0097O017", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "unclear", "carry": "unclear", "headwear": "a hood"}
+{"outfit": "0097O018", "upper_colour": "black", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "a hood"}
+{"outfit": "0097O019", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0098O002", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0099O006", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0099O017", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0099O019", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0099O021", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0099O025", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0100O009", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0100O018", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0100O020", "upper_colour": "blue", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0100O023", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0101O005", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0101O006", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0101O013", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0101O014", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0101O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0101O018", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0101O021", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0102O006", "upper_colour": "black", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0102O014", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0102O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0102O018", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0102O021", "upper_colour": "black", "lower_colour": "grey", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "unclear"}
+{"outfit": "0103O006", "upper_colour": "black", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0103O015", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0103O016", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0103O020", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "a hood"}
+{"outfit": "0103O023", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0104O001", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0104O005", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "a hat or cap"}
+{"outfit": "0104O018", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0104O020", "upper_colour": "grey", "lower_colour": "grey", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a backpack", "headwear": "unclear"}
+{"outfit": "0106O005", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0106O014", "upper_colour": "pink or purple", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0106O015", "upper_colour": "grey", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0106O018", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0106O021", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0106O022", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0106O024", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0106O029", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0109O004", "upper_colour": "grey", "lower_colour": "blue", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0110O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0112O002", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0201O003", "upper_colour": "grey", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0202O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0202O005", "upper_colour": "yellow or orange", "lower_colour": "unclear", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0202O006", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0203O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0203O005", "upper_colour": "pink or purple", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0204O003", "upper_colour": "red", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0204O005", "upper_colour": "blue", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0205O003", "upper_colour": "red", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "nothing", "headwear": "none"}
+{"outfit": "0205O005", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0206O003", "upper_colour": "red", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0206O005", "upper_colour": "white", "lower_colour": "brown or beige", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0208O004", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0208O007", "upper_colour": "grey", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0210O003", "upper_colour": "black", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "skirt or dress", "carry": "nothing", "headwear": "none"}
+{"outfit": "0210O005", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0211O002", "upper_colour": "black", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0211O004", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "unclear", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0211O006", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "unclear", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0212O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "a backpack", "headwear": "unclear"}
+{"outfit": "0215O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0215O004", "upper_colour": "patterned or multi-colour", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0216O003", "upper_colour": "unclear", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0216O006", "upper_colour": "white", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0218O003", "upper_colour": "blue", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0218O005", "upper_colour": "black", "lower_colour": "blue", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0226O005", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0227O005", "upper_colour": "blue", "lower_colour": "patterned or multi-colour", "upper_type": "unclear", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0229O004", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0230O004", "upper_colour": "patterned or multi-colour", "lower_colour": "grey", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0231O002", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0231O004", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0232O002", "upper_colour": "blue", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0232O004", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0233O002", "upper_colour": "blue", "lower_colour": "grey", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0233O004", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0234O002", "upper_colour": "blue", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0234O004", "upper_colour": "red", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a suitcase or rolling bag", "headwear": "none"}
+{"outfit": "0238O005", "upper_colour": "white", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0239O003", "upper_colour": "blue", "lower_colour": "brown or beige", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0239O005", "upper_colour": "black", "lower_colour": "white", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0241O003", "upper_colour": "unclear", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "unclear", "carry": "nothing", "headwear": "none"}
+{"outfit": "0241O005", "upper_colour": "unclear", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0242O003", "upper_colour": "red", "lower_colour": "brown or beige", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0242O005", "upper_colour": "grey", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0243O001", "upper_colour": "grey", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0243O003", "upper_colour": "black", "lower_colour": "grey", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0243O005", "upper_colour": "black", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0245O001", "upper_colour": "black", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "a backpack", "headwear": "unclear"}
+{"outfit": "0245O003", "upper_colour": "black", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "nothing", "headwear": "none"}
+{"outfit": "0247O003", "upper_colour": "white", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "nothing", "headwear": "none"}
+{"outfit": "0247O005", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "a backpack", "headwear": "unclear"}
+{"outfit": "0248O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0248O005", "upper_colour": "black", "lower_colour": "white", "upper_type": "long sleeves or jumper", "lower_type": "shorts", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0249O002", "upper_colour": "green", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0249O004", "upper_colour": "red", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0250O002", "upper_colour": "blue", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0250O004", "upper_colour": "blue", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0256O001", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0256O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0256O005", "upper_colour": "yellow or orange", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0257O003", "upper_colour": "blue", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0257O005", "upper_colour": "unclear", "lower_colour": "brown or beige", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0258O001", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0258O003", "upper_colour": "grey", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0258O006", "upper_colour": "grey", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "unclear"}
+{"outfit": "0260O001", "upper_colour": "white", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0260O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0260O006", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0263O003", "upper_colour": "blue", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0263O005", "upper_colour": "blue", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0267O003", "upper_colour": "white", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0267O006", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0267O007", "upper_colour": "yellow or orange", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "a hat or cap"}
+{"outfit": "0268O002", "upper_colour": "black", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0268O003", "upper_colour": "white", "lower_colour": "unclear", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0268O004", "upper_colour": "yellow or orange", "lower_colour": "black", "upper_type": "unclear", "lower_type": "trousers", "carry": "another object", "headwear": "none"}
+{"outfit": "0269O001", "upper_colour": "yellow or orange", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0269O003", "upper_colour": "blue", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0269O005", "upper_colour": "black", "lower_colour": "grey", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "nothing", "headwear": "none"}
+{"outfit": "0271O001", "upper_colour": "black", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0271O005", "upper_colour": "blue", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0272O003", "upper_colour": "blue", "lower_colour": "blue", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0272O005", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0277O001", "upper_colour": "green", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0277O003", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0277O006", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0278O001", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0278O003", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "unclear", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0278O007", "upper_colour": "yellow or orange", "lower_colour": "brown or beige", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "a backpack", "headwear": "a hat or cap"}
+{"outfit": "0279O003", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0279O005", "upper_colour": "yellow or orange", "lower_colour": "blue", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0279O006", "upper_colour": "unclear", "lower_colour": "blue", "upper_type": "unclear", "lower_type": "trousers", "carry": "a backpack", "headwear": "unclear"}
+{"outfit": "0280O001", "upper_colour": "patterned or multi-colour", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0280O003", "upper_colour": "red", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "none"}
+{"outfit": "0280O005", "upper_colour": "patterned or multi-colour", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0285O005", "upper_colour": "black", "lower_colour": "black", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0292O003", "upper_colour": "red", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0292O005", "upper_colour": "red", "lower_colour": "black", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0294O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0294O005", "upper_colour": "red", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0295O003", "upper_colour": "unclear", "lower_colour": "unclear", "upper_type": "unclear", "lower_type": "unclear", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0295O005", "upper_colour": "pink or purple", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a handbag or shoulder bag", "headwear": "none"}
+{"outfit": "0296O001", "upper_colour": "grey", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "unclear", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0296O003", "upper_colour": "blue", "lower_colour": "grey", "upper_type": "unclear", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0296O005", "upper_colour": "black", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "a backpack", "headwear": "none"}
+{"outfit": "0297O003", "upper_colour": "grey", "lower_colour": "grey", "upper_type": "t-shirt or short sleeves", "lower_type": "shorts", "carry": "nothing", "headwear": "none"}
+{"outfit": "0297O005", "upper_colour": "grey", "lower_colour": "black", "upper_type": "long sleeves or jumper", "lower_type": "trousers", "carry": "unclear", "headwear": "unclear"}
+{"outfit": "0298O001", "upper_colour": "patterned or multi-colour", "lower_colour": "grey", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0298O003", "upper_colour": "blue", "lower_colour": "grey", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "none"}
+{"outfit": "0298O005", "upper_colour": "blue", "lower_colour": "brown or beige", "upper_type": "jacket or coat", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}
+{"outfit": "0300O001", "upper_colour": "pink or purple", "lower_colour": "blue", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "unclear", "headwear": "none"}
+{"outfit": "0301O001", "upper_colour": "grey", "lower_colour": "unclear", "upper_type": "t-shirt or short sleeves", "lower_type": "trousers", "carry": "nothing", "headwear": "a hat or cap"}

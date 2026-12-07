@@ -26,7 +26,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import io
 import json
 import os
 import random
@@ -39,7 +38,6 @@ from collections import defaultdict
 
 from . import storage
 from .perception_data import load_manifest
-from .qwen3vl import LETTERS, mc_text
 from .vdm_splits import OPT, raw, sha256
 
 SEED = 0
@@ -52,9 +50,14 @@ LLAVA = "30_60_s_youtube_v0_1"
 # Every evaluation set: name -> manifest (relative to DATA_ROOT). Test sets are only for the final run.
 DEV = {"perception_dev": "manifests/dev.jsonl", "nextqa_dev": "manifests/nextqa_val1000.jsonl",
        **{f"{d}_dev": f"vdm/manifests/{d}_dev.jsonl" for d in ("star", "charades_sta", "clevrer", "llava_video", "trafficqa")}}
+# Stage C (docs/harness-plan.md §5): CCTV dev / test on held-out MEVA cameras, built by cctv_data sets.
+if os.path.exists(storage.path("vdm/manifests/cctv_dev.jsonl")):
+    DEV["cctv_dev"] = "vdm/manifests/cctv_dev.jsonl"
 BENCH = {"videomme_short": "vdm/manifests/videomme_short.jsonl", "tempcompass_mc": "vdm/manifests/tempcompass_mc.jsonl"}
 TEST = {"perception_test": "manifests/test.jsonl",
         **{f"{d}_test": f"vdm/manifests/{d}_test.jsonl" for d in ("nextqa", "star", "charades_sta", "clevrer", "llava_video", "trafficqa")}}
+if os.path.exists(storage.path("vdm/manifests/cctv_test.jsonl")):
+    TEST["cctv_test"] = "vdm/manifests/cctv_test.jsonl"
 EVAL = {**DEV, **BENCH, **TEST}
 
 # Stage 2 mix (plan, 2026-11-09): questions per source and the most taken from one video.
@@ -97,6 +100,7 @@ def kind(r) -> str:
 
 def turns(r) -> list[tuple[str, str]]:
     """(user text, reference answer) per turn of one question (CLEVRER multi-answer: one per option)."""
+    from .qwen3vl import LETTERS, mc_text  # imports MLX (Mac only); lazy so the module loads on Linux
     k = kind(r)
     if k == "mc":
         q = r["question"]
@@ -130,6 +134,7 @@ def parse_span(text):
 # ------------------------------------------------------------------ benchmarks
 def bench(args):
     import pandas as pd
+    from .qwen3vl import LETTERS
     storage.require_root()
     vm = pd.read_parquet(raw("videomme", "test.parquet"))
     out = []
@@ -151,37 +156,6 @@ def bench(args):
         print(f"{n}: {len(o)} questions, {len({r['video_id'] for r in o})} videos")
 
 
-class _HttpFile(io.RawIOBase):
-    """Seekable read-only file over HTTP range requests (reads one zip member without the rest)."""
-
-    def __init__(self, url):
-        self.url, self.pos = url, 0
-        self.size = int(urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=60).headers["Content-Length"])
-
-    def readable(self):
-        return True
-
-    def seekable(self):
-        return True
-
-    def tell(self):
-        return self.pos
-
-    def seek(self, off, whence=0):
-        self.pos = {0: off, 1: self.pos + off, 2: self.size + off}[whence]
-        return self.pos
-
-    def readinto(self, b):
-        if self.pos >= self.size:
-            return 0
-        end = min(self.size, self.pos + len(b)) - 1
-        req = urllib.request.Request(self.url, headers={"Range": f"bytes={self.pos}-{end}"})
-        data = urllib.request.urlopen(req, timeout=120).read()
-        b[:len(data)] = data
-        self.pos += len(data)
-        return len(data)
-
-
 def _put(member_reader, dest):
     """Copy to ``dest`` via a temporary name, so an interrupted copy is redone next time."""
     os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -193,6 +167,7 @@ def _put(member_reader, dest):
 
 def fetch_bench(args):
     """Video-MME: only the short videos, read out of the 20 remote zips. TempCompass: whole zip."""
+    from video_eval.remote_zip import open_remote_zip
     storage.require_root()
     want = {r["video_id"] for r in rows(BENCH["videomme_short"])}
     dest = lambda v: storage.path("vdm", "videos", "videomme", f"{v}.mp4")
@@ -202,7 +177,7 @@ def fetch_bench(args):
     for i in range(1, 21):
         if not todo:
             break
-        z = zipfile.ZipFile(io.BufferedReader(_HttpFile(f"{base}/videos_chunked_{i:02d}.zip"), 1 << 23))
+        z = open_remote_zip(f"{base}/videos_chunked_{i:02d}.zip")
         for m in z.infolist():
             v = os.path.basename(m.filename)[:-4]
             if v in todo:

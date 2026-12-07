@@ -76,7 +76,7 @@ class LiveReader:
         per = gh * gw
         if t != k + 1 or enc.pixel_values.shape[0] != t * per:
             raise ValueError(f"unexpected video grid {enc.grid_thw.tolist()} for group {k}")
-        one = q3.Encoded(None, enc.pixel_values[k * per:], np.array([[1, gh, gw]]), "")
+        one = q3.Encoded(None, enc.pixel_values[k * per:], np.array([[1, gh, gw]]))
         feats, deep = q3.vision_features(m, one)
         if self.cache is None:
             self.cache = [KVCache() for _ in m.language_model.model.layers]

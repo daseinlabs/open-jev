@@ -17,7 +17,7 @@ import mlx.core as mx
 import mlx.nn as nn
 import numpy as np
 
-LETTERS = list("ABCDEFGH")
+LETTERS = list("ABCDEFGHIJK")  # up to 11 options (T6 colour vocab)
 LORA_TARGETS = ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
 MC_SUFFIX = "Answer with the option's letter from the given choices directly."
 
@@ -31,7 +31,6 @@ class Encoded:
     input_ids: np.ndarray       # (1, L) int
     pixel_values: np.ndarray    # (patches, 1536)
     grid_thw: np.ndarray        # (videos, 3)
-    text: str                   # prompt text with video pads collapsed (for checks)
 
 
 class Inputs:
@@ -58,29 +57,23 @@ class Inputs:
         self.assistant_ids = self.tok.encode("assistant\n", add_special_tokens=False)
 
     def encode(self, turns: list[tuple[str, str | None]], video, add_generation_prompt: bool) -> Encoded:
-        """``turns``: (user text, assistant answer or None); the video goes before the first question.
-        ``video``: one video, or a list of (label, video) with the same frame count: each label's
-        text goes just before its video."""
+        """``turns``: (user text, assistant answer or None); the video goes before the first question."""
         from transformers.video_utils import VideoMetadata
-        vids = video if isinstance(video, list) else [(None, video)]
-        first = [c for label, _ in vids for c in ([{"type": "text", "text": label}] if label else []) + [{"type": "video"}]]
         msgs = []
         for i, (q, a) in enumerate(turns):
-            content = (first if i == 0 else []) + [{"type": "text", "text": q}]
+            content = ([{"type": "video"}] if i == 0 else []) + [{"type": "text", "text": q}]
             msgs.append({"role": "user", "content": content})
             if a is not None:
                 msgs.append({"role": "assistant", "content": [{"type": "text", "text": a}]})
         text = self.proc.apply_chat_template(msgs, tokenize=False, add_generation_prompt=add_generation_prompt)
-        n = len(vids[0][1].frames)
+        n = len(video.frames)
         # frames_indices / fps = our own sample times, so the prompt's "<t seconds>" are exact.
-        metas = [VideoMetadata(total_num_frames=n, fps=1.0, frames_indices=list(v.timestamps),
-                               width=v.width, height=v.height, duration=v.duration_s) for _, v in vids]
-        out = self.proc(text=[text], videos=[v.frames for _, v in vids], video_metadata=metas, do_sample_frames=False,
+        meta = VideoMetadata(total_num_frames=n, fps=1.0, frames_indices=list(video.timestamps),
+                             width=video.width, height=video.height, duration=video.duration_s)
+        out = self.proc(text=[text], videos=[video.frames], video_metadata=[meta], do_sample_frames=False,
                         size={"shortest_edge": 4096, "longest_edge": n * self.pixels_per_frame},
                         cap_pixels_per_frame=False, return_tensors="np")
-        ids = out["input_ids"]
-        shown = self.tok.decode([t for t in ids[0].tolist() if t != self.proc.video_token_id])
-        return Encoded(ids, out["pixel_values_videos"], out["video_grid_thw"], shown)
+        return Encoded(out["input_ids"], out["pixel_values_videos"], out["video_grid_thw"])
 
     def answer_turns(self, ids: np.ndarray) -> list[tuple[list[int], list[int]]]:
         """Per assistant turn, (positions, targets): its tokens (answer + <|im_end|>) as next-token targets."""
@@ -141,7 +134,7 @@ def prefill(model, enc: Encoded, vis) -> Prefix:
     ids = enc.input_ids[0].tolist()
     vid = model.config.video_token_index
     n = max(i for i, t in enumerate(ids) if t == vid) + 1
-    sub = Encoded(enc.input_ids[:, :n], enc.pixel_values, enc.grid_thw, "")
+    sub = Encoded(enc.input_ids[:, :n], enc.pixel_values, enc.grid_thw)
     cache = [KVCache() for _ in model.language_model.model.layers]
     hidden(model, sub, vis, cache)
     mx.eval([c.keys for c in cache])

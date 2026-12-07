@@ -6,6 +6,9 @@
     python -m video_train.vdm_train train --tag smoke --limit-videos 16 --dev-videos 2 --save-every 1
     python -m video_train.vdm_eval run --set all --tag stageA_ep1 --adapter "<DATA_ROOT>/vdm/checkpoints/stageA_ep1"
 
+``--model 2b`` trains Qwen3-VL-2B instead (e.g. ``--tag stageA_2b``; Stage B then ``--init-adapter`` from the 2B
+Stage A checkpoint), with ``vdm_eval run --model 2b``.
+
 Data: ``--mix`` (default ``vdm/manifests/train_mix.jsonl``), one row per video with its questions packed into one
 multi-turn conversation (``qwen3vl.Inputs.encode``); 16 frames, 192 vision tokens per 2 frames
 (the stage 1 format). One forward and backward per video; the encoder stays frozen.
@@ -48,8 +51,8 @@ import numpy as np
 from . import storage
 from .history import log_run
 from .models import local_model, store_path
-from .vdm_data import DEV, rows, kind
-from .vdm_eval import MLX8, Qwen
+from .vdm_data import DEV, kind, load_row_video, rows
+from .vdm_eval import MODELS, Qwen
 
 MIX = "vdm/manifests/train_mix.jsonl"
 
@@ -77,7 +80,6 @@ def dev_sample(n_videos, seed=0):
 
 
 def dev_curve(b, sample, frames, step, path):
-    from openjev.video import load_video
     b.model.eval()
     rec, t0 = {"step": step}, time.time()
     for name, rs in sample.items():
@@ -86,9 +88,7 @@ def dev_curve(b, sample, frames, step, path):
             by[r["video_id"]].append(r)
         right, nll = [], []
         for vqs in by.values():
-            with storage.drive_guard():
-                video = load_video(storage.path(vqs[0]["video"]), n_frames=frames)
-            b.start(video, vqs[0])
+            b.start(load_row_video(vqs[0], frames), vqs[0])
             for r in vqs:
                 res = b.score(r)
                 right.append(bool(res["correct"]))
@@ -108,7 +108,6 @@ def train(args):
     import mlx.nn as nn
     import mlx.optimizers as optim
     from mlx.utils import tree_flatten, tree_map, tree_unflatten
-    from openjev.video import load_video
     from . import qwen3vl as q3
     from .adapters import save_adapter
 
@@ -120,7 +119,7 @@ def train(args):
     steps_per_epoch = math.ceil(len(data) / args.videos_per_step)
     total = steps_per_epoch * args.epochs
     warmup = max(1, int(total * args.warmup))
-    config = {"model": MLX8, "mix": args.mix, **({"init_adapter": args.init_adapter} if args.init_adapter else {}), "videos": len(data), "turns": sum(len(r["turns"]) for r in data),
+    config = {"model": MODELS[args.model], "mix": args.mix, **({"init_adapter": args.init_adapter} if args.init_adapter else {}), "videos": len(data), "turns": sum(len(r["turns"]) for r in data),
               "epochs": args.epochs, "videos_per_step": args.videos_per_step, "lr": args.lr, "warmup": args.warmup,
               "rank": args.rank, "lora_alpha": args.lora_alpha, "clip": 1.0, "seed": args.seed,
               "frames": args.frames, "tokens": args.tokens, "loss": "mean over turns of per-turn token CE",
@@ -136,8 +135,8 @@ def train(args):
         return
 
     mx.random.seed(args.seed)  # same LoRA initialization for every run
-    inp = q3.Inputs(store_path(MLX8), args.tokens)
-    model = q3.attach_lora(q3.load_model(local_model(MLX8)), rank=args.rank, alpha=args.lora_alpha)
+    inp = q3.Inputs(store_path(MODELS[args.model]), args.tokens)
+    model = q3.attach_lora(q3.load_model(local_model(MODELS[args.model])), rank=args.rank, alpha=args.lora_alpha)
     schedule = optim.join_schedules([optim.linear_schedule(0.0, args.lr, warmup),
                                      optim.cosine_decay(args.lr, max(1, total - warmup))], [warmup])
     opt = optim.AdamW(learning_rate=schedule, weight_decay=0.0)
@@ -156,22 +155,18 @@ def train(args):
             sys.exit(f"{args.init_adapter}: LoRA layers differ from this model's ({len(w)} vs {len(lora)} tensors)")
         model.load_weights(list(w.items()), strict=False)
         print(f"{args.tag}: starting from {args.init_adapter}", flush=True)
-    b = Qwen(args.tokens, model=model, inp=inp)
+    b = Qwen(args.tokens, model=model, inp=inp, name=MODELS[args.model])
     sample = dev_sample(args.dev_videos) if args.dev_every else None
     curve = os.path.join(d, "dev_curve.jsonl")
     model.train()
 
     loss_grad = nn.value_and_grad(model, lambda m, enc, vis: q3.turn_ce(m, inp, enc, vis)[0])
 
-    def decode(r):
-        with storage.drive_guard():
-            return load_video(storage.path(r["video"]), n_frames=args.frames)
-
     seq = [(s, data[i]) for s in range(state["step"], total)
            for i in order(len(data), args.seed, s // steps_per_epoch)[
                (s % steps_per_epoch) * args.videos_per_step:(s % steps_per_epoch + 1) * args.videos_per_step]]
     pool = ThreadPoolExecutor(1)
-    nxt = pool.submit(decode, seq[0][1])
+    nxt = pool.submit(load_row_video, seq[0][1], args.frames)
     log_f = open(os.path.join(d, "train_log.jsonl"), "a")
     print(f"{args.tag}: {len(data)} videos / {config['turns']} turns, {total} steps "
           f"({args.epochs} pass{'es' * (args.epochs > 1)} x {steps_per_epoch}), warmup {warmup}", flush=True)
@@ -184,7 +179,7 @@ def train(args):
             video = nxt.result()
             i += 1
             if i < len(seq):
-                nxt = pool.submit(decode, seq[i][1])
+                nxt = pool.submit(load_row_video, seq[i][1], args.frames)
             enc = inp.encode([tuple(t) for t in r["turns"]], video, False)
             vis = q3.vision_features(model, enc)
             loss, grads = loss_grad(model, enc, vis)
@@ -239,6 +234,7 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
     t = sub.add_parser("train")
     t.add_argument("--tag", default="stageA_ep1")
+    t.add_argument("--model", choices=MODELS, default="4b", help="Qwen3-VL size")
     t.add_argument("--mix", default=MIX, help="training manifest (relative to DATA_ROOT)")
     t.add_argument("--init-adapter", default="", help="start from this trained LoRA directory")
     t.add_argument("--epochs", type=int, default=1, help="passes over the mix")
