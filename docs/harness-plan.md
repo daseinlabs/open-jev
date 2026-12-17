@@ -2,7 +2,7 @@
 
 Running record for the `harness` branch. Same rules as `docs/video-decision-model-plan.md`:
 design fixed before results, decisions dated, newest decision wins. The video model is the
-fine-tuned Qwen3-VL-4B with the `stageB_ep1` LoRA adapter (that plan, "Stage B").
+fine-tuned Qwen3-VL-4B with the `stageC_ep1` LoRA adapter (Stage C, §4; it continues from `stageB_ep1`).
 
 ## Goal
 
@@ -12,7 +12,7 @@ fine-tune that makes the model good at the harness's questions.
 - Playbook 1: unattended / abandoned bag at an airport. Playbook 2 (later): missing child in a park.
 - Release: demos and a non-commercial Hugging Face release only (never sold). **Public demos
   never show clips from research-only datasets.**
-- Footage never leaves the machine. The investigator reads text only.
+- Footage never leaves the machine.
 
 ## Architecture (decided 2026-12-01, not reopened here)
 
@@ -21,8 +21,8 @@ fine-tune that makes the model good at the harness's questions.
 | PIPE | open-source detection, tracking, re-ID, static-object trigger, index (always on) | who and where |
 | CODE (harness) | camera map, clock sync, case file, time search, walking-time and same-moment rules, candidates, playbook rules | what is possible |
 | VLM (our model) | `watch()`: calibrated probabilities over a template's options, about the boxed target only | what happened |
-| INVESTIGATOR | a Claude Code session (no Claude API yet), text only, calls the CLI | what to ask next, resolve / escalate |
-| HUMAN | one-tap identity confirmation, acts on alerts, operator page | final authority |
+| INVESTIGATOR | code since 2026-12-11 (`harness/investigate.py`): the playbook stages and rules run in a fixed order per still object; the Claude Code session is retired for this playbook | what to ask next, resolve / escalate |
+| HUMAN | reads `report.html` (static, alerts first) and acts on alerts | final authority |
 
 No two-video comparison in the VLM in v1: identity = tracker + re-ID + walking-time rules +
 distinguishing questions + human tap.
@@ -44,14 +44,14 @@ min" → owner returns (VLM confirms, case closed) or goes landside through a on
 
 | stage | goal | templates | code / PIPE |
 |---|---|---|---|
-| S0 trigger | bag static ≥ 90 s, no person track within the attended radius for ≥ 60 s | – | PIPE static-object trigger writes `cases/pending/<id>.json` |
-| S1 confirm | is it a bag, is anyone with it | T1 | attended = a person track within 2 bag widths (code) |
-| S2 appearance | when did the bag appear | T3 (fast) | `timesearch` (binary search) |
-| S3 owner | who brought it, what they did | T4, T5 | owner = person track overlapping the bag box at the appearance time; walks away / stays = owner's track distance to the bag over time (code) |
-| S4 describe | owner's description, fixed vocabulary | T6 | stored on the subject; used by T7 later |
-| S5 follow | where the owner went | T7, T8, T9 | `candidates` on neighbour cams within walking-time windows; human tap if ≥ 2 survive |
-| S6 condition | wait for return / timeout | T5 (picks it up) | `condition set`; harness re-queues the case on a sighting at the bag or expiry |
-| S7 decide | resolve or escalate, write alert | – | `decide` |
+| S0 trigger | a bag object still ≥ 90 s (every one becomes a case) | – | PIPE `candidates` |
+| S1 confirm | is it a bag | T1 | window where the object is most in view (pixels) |
+| S2 appearance | when did it arrive, when was it taken | – | pixels at the spot vs its still look (correlation ≥ 0.6, ignoring times a person box covers it): `scene.presence` |
+| S3 owner | who brought it | T4, T5 | SAM 2 follows the object back from just after it arrives; the person whose box moves the way it moves is the owner; else the person covering it as it appears; there from the start: every still person with it ≥ 3 s in its first 10 s, and it counts as left only when all of them have left (`scene.carrier`, `scene.keepers`) |
+| S4 describe | owner's description, fixed vocabulary | T6 | 4 attributes on SAM 2 owner boxes |
+| S5 follow | did the owner leave it, where did they go | – | SAM 2 follows the owner (1 s steps, 4 s once still); a box counts at score ≥ 2.2; "with it" = their box covers ≥ 20% of the object, or its bottom edge is within 0.2 of their height of the object's base (`scene.near`); back = with it ≥ 3 s; then SAM 2 at 4/s to the frame edge (`scene.follow_owner`, `scene.exit_route`). Other cameras: not yet |
+| S6 taken | who took it | T5, T6 | SAM 2 follows the object forward from its last still moment; description compared with the owner's |
+| S7 decide | resolve or escalate | – | rules below, `report.html` |
 
 ### Question templates (v1, 2026-12-01)
 
@@ -86,154 +86,60 @@ Vocabularies (no gender, ethnicity or age except child/adult, which playbook 2 n
 
 ### Decision rules
 
-The investigator uses an answer only if its top option is not `unclear` and its calibrated
-probability is ≥ **τ = 0.80** (fixed per template from the dev calibration in §5). Otherwise it
-may re-ask once with another window or camera; still below τ → the step counts as `unclear`.
+An answer counts only if its top option is not `unclear` and its calibrated probability is ≥
+**τ = 0.80**. The rules decide from code facts (S2-S6); model answers confirm the object (R1),
+describe people (R5, R6) and are shown as evidence. Applied in this order by `harness/investigate.py`.
 
 | rule | when | action |
 |---|---|---|
-| R1 not a bag | T1 = another object | close `FALSE_ALARM` |
-| R2 attended | a person stays within 2 bag widths (code) and is not the owner leaving after T5 = puts it down | close `ATTENDED` |
-| R3 no owner | T4 = already there and timesearch hits the start of retained footage, or no person track at the appearance time | `ESCALATE` medium ("owner unknown") |
-| R4 handover | T5 = hands it to another person | the receiver becomes the new owner subject; continue S4 |
-| R5 candidate filter | T7 = does not match | drop the candidate; matches → keep; ≥ 2 kept after a distinguishing T6 → human tap |
-| R6 low-risk place | owner enters toilets, shop, café, seating (T8, zone kinds `facility`) | `LOW_RISK_PENDING`, condition: owner back at the bag within 10 min (toilets) / 15 min (shop, café) |
-| R7 return | owner sighting back at the bag (code) and T5 = picks it up | close `RESOLVED_OWNER_RETURNED` |
-| R8 one-way exit | owner crosses an edge marked `one_way` towards landside / exit | `ESCALATE` high immediately |
-| R9 lost | no candidate survives within the walking window + 60 s slack on any neighbour | `ESCALATE` medium ("owner lost") |
-| R10 expiry | a condition expires | `ESCALATE` medium |
-| R11 bag moved | T5 = picks it up on a person who is not the owner | `ESCALATE` high ("bag taken by non-owner") |
+| R1 not a bag | T1 = another object (confident) | `FALSE_ALARM` |
+| R2 no owner | nobody brings it and nobody stays with it at the start | `ESCALATE` low ("owner not on this camera") |
+| R3 attended | the owner is never away from it for 60 s | `ATTENDED` |
+| R4 left | the owner is away 60 s and it is still there | `ESCALATE` medium, with where the owner went |
+| R5 owner took it | taken by someone whose T6 answers match the owner's | `RESOLVED_OWNER_RETURNED` |
+| R6 someone else took it | taken by someone who does not match | `ESCALATE` high |
 
-Hard limits (code, not investigator): ≤ 40 `watch` calls per case, ≤ 3 open candidate
-branches, every `decide` cites the timeline entries it rests on.
+Every clip of a person uses that person's SAM 2 boxes, so all questions in a case are about the
+same person. Output: `<DATA_ROOT>/harness/report.html` (static, no server), alerts first.
 
 ---
 
-## 2. Tool interfaces, CLI and case queue
+## 2. Code, CLI and case file (since 2026-12-11)
 
-All tools are plain Python functions in `harness/` returning JSON-serialisable dicts. The CLI is
-a thin wrapper: `python -m harness <tool> ...` prints the same dict as JSON. Later the same
-functions are registered as API tools or an MCP server without change.
+The 2026-12-01 design here (an LLM investigator claiming cases from a queue and calling tools
+such as `track_show`, `subject_set`, `human_ask`, and a local operator server) is retired. The
+playbook now runs as code, one case per still object.
 
-### Text-only rule
-
-- Tool outputs carry **clip ids** (`clip:<case>:<n>`), never paths. The clip registry
-  (`<case dir>/clips.jsonl`: id → camera, times, target, render settings, media path) is read by
-  the harness and the operator page only.
-- The skill tells the session never to open images or video.
-- Enforced too by Claude Code permission rules in the repo's `.claude/settings.json` (applied 2026-12-01): deny
-  `Read` on video / image files (mp4, avi, mov, mkv, jpg, jpeg, png, webp) and on
-  `<DATA_ROOT>/harness/`. Shell commands are not covered by these rules; the skill forbids them.
-
-### Tools
+| file | what |
+|---|---|
+| `harness/pipe.py` | RT-DETRv2 + ByteTrack index per clip; `candidates`: bag objects still ≥ `static_s` |
+| `harness/scene.py` | pixels and SAM 2: `presence` (arrived / taken), `carrier`, `keepers`, `follow_owner`, `exit_route` |
+| `harness/sam.py` | SAM 2.1 tiny streaming tracker (`track`, `follow`) |
+| `harness/tools.py` | case store, `watch` (our model on the boxed subject), `show` (clip only), `decide` |
+| `harness/investigate.py` | stages S1–S6 and rules R1–R6 per still object |
+| `harness/__main__.py` | CLI; `report.html` is the template for the static report |
 
 ```
-case_list(status="pending") -> [{case_id, playbook, created, trigger_summary}]
-case_claim(case_id) -> case            # atomic rename pending/ → active/
-case_show(case_id) -> case             # full case file (schema below)
-
-timesearch(case_id, cam, target, template="T3", t_lo, t_hi, want="first_present",
-           tol_s=2) -> {t_found, steps:[{t, answer, p}], clip_ids, entry_id}
-    # binary search over [t_lo, t_hi] with the fast template; stops at tol_s or 12 steps;
-    # every step becomes a timeline entry.
-
-watch(case_id, cam, t0, t1, template, target, slots={}, frames=None)
-   -> {entry_id, clip_id, template, answer, probs:{option: p}, confident: bool,
-       timestamp: float|None, model_s, decode_s}
-    # target = {"track": "c31:t0412"} or {"box": [x,y,w,h], "t": ...} (static object);
-    # the box is drawn on every frame from the tracker; question text comes only from the
-    # template + slots; model_s = compute only, decode_s reported apart.
-
-candidates(case_id, subject, from_cam, t_leave, max_n=5)
-   -> [{cand_id, cam, track, t_first, walk_ok: bool, reid_sim, same_moment_conflict: bool}]
-    # neighbours from the camera map, window [t_leave + walk_min, t_leave + walk_max + slack],
-    # ranked by re-ID similarity; drops tracks that conflict with a confirmed sighting at the
-    # same moment elsewhere.
-
-track_show(case_id, track) -> {cam, t_first, t_last, zones:[{zone, t_in, t_out}], exit_zone}
-map_show(cam) -> {zones, neighbours:[{cam, via_zone, walk_s:[min,max], one_way}]}
-
-subject_set(case_id, subject, track|cand_id, role)     # owner, receiver, ...
-condition_set(case_id, kind="returns_to", subject, place, within_s) -> {condition_id, expires}
-human_ask(case_id, question, cand_ids) -> {request_id}   # case → waiting/ until answered
-decide(case_id, status, risk, summary, evidence_entries:[...]) -> {alert_id}
+python -m harness run [--clip <MEVA clip> ...]   # index if needed, investigate, write report.html
+python -m harness report                          # rebuild report.html from the case files
+python -m harness.pipe index --clip <MEVA clip>   # detector index only
 ```
 
-Statuses: `FALSE_ALARM`, `ATTENDED`, `RESOLVED_OWNER_RETURNED`, `LOW_RISK_PENDING`,
-`ESCALATE` (risk low / medium / high).
+Case file `<DATA_ROOT>/harness/cases/<clip>_<object>.json`: `object` (the still box and times),
+`subjects` (`bag`, `owner`, `owner_route`, `taker`, each with its own boxes `[[t, x1, y1, x2,
+y2]]`), `facts` (arrived, taken, owner, owner_left_at, owner_away_s, owner_description,
+owner_exit, taker), `timeline` (every model answer with probabilities), `clips`
+(`clips/<case>/<n>.mp4`) and `decision` (status, risk, summary). Statuses: `FALSE_ALARM`,
+`ATTENDED`, `RESOLVED_OWNER_RETURNED`, `ESCALATE` (risk low / medium / high).
 
-### Case file (`cases/<state>/<case_id>.json`)
+Model clips are rendered from the subject's boxes, so a question is only ever about that subject.
+`model_s` is compute only; `decode_s` is reported apart.
 
-```json
-{
-  "case_id": "2026-12-01T14-03-11_c31_bag07",
-  "playbook": "abandoned_bag@1",
-  "site": "airport_demo",
-  "status": "active",
-  "trigger": {"kind": "static_object", "cam": "c31", "track": "c31:o0007",
-              "box": [812, 540, 64, 58], "static_since": "2026-12-01T14:01:41Z", "static_s": 90},
-  "subjects": {"bag": {"tracks": ["c31:o0007"]},
-               "owner": {"tracks": ["c31:t0412", "c27:t0090"],
-                         "description": {"upper": "red", "lower": "black", "carry": "backpack"}}},
-  "timeline": [
-    {"entry_id": "e12", "time": "2026-12-01T13:58:02Z", "cam": "c31", "subject": "owner",
-     "template": "T5", "slots": {}, "answer": "puts it down and walks away",
-     "probs": {"puts it down and walks away": 0.91, "...": 0.03, "unclear": 0.02},
-     "confident": true, "clip_id": "clip:2026-12-01T14-03-11_c31_bag07:7", "by": "watch"}
-  ],
-  "candidates": [{"cand_id": "k3", "cam": "c27", "track": "c27:t0090", "state": "kept"}],
-  "conditions": [{"condition_id": "q1", "kind": "returns_to", "subject": "owner",
-                  "place": "c31:bag", "expires": "2026-12-01T14:20:00Z", "state": "open"}],
-  "decisions": [{"time": "...", "status": "LOW_RISK_PENDING", "risk": "low",
-                 "summary": "...", "evidence_entries": ["e12", "e15", "e19"]}],
-  "human": [],
-  "limits": {"watch_calls": 11}
-}
-```
+### Camera map (not built yet)
 
-### Camera map (`harness/sites/<site>.yaml`)
-
-```yaml
-site: airport_demo
-clock: {reference: ntp, cams: {c31: {offset_s: 0.0}, c27: {offset_s: -1.2}}}
-cameras:
-  c31:
-    kind: eo            # eo | ir | fisheye
-    zones:
-      gate_31_seating: {kind: seating, polygon: [[x,y], ...]}
-      corridor_west:   {kind: exit,    polygon: [...]}
-    neighbours:
-      - {cam: c27, from_zone: corridor_west, to_zone: corridor_east, walk_s: [20, 60]}
-      - {cam: c40, from_zone: corridor_west, to_zone: checkpoint_in, walk_s: [60, 180],
-         one_way: true, side: landside}
-  c27:
-    zones:
-      toilets_m: {kind: facility, polygon: [...]}
-```
-
-Zone polygons are in image coordinates; `track_show` reports zone entries from track feet
-points. For MEVA (§4) the clock offsets come from its clip time table and the camera models from
-its KRTD files.
-
-### Case queue and the Claude Code investigator
-
-```
-cases/pending/   PIPE trigger writes here
-cases/active/    claimed by a session (atomic rename)
-cases/waiting/   open condition or human request; the harness moves it back to pending/
-                 when a matching sighting, a human answer or an expiry arrives
-cases/closed/
-```
-
-- The investigator is a Claude Code session started in the repo. Its instructions are a repo
-  skill, `.claude/skills/cctv-investigate/SKILL.md`: loop = `case list` → `case claim` → follow
-  the playbook → `decide` → next case; never open media; cite entry ids in every decision.
-- Templates, slots, vocabularies, thresholds and rules live in one machine-readable file,
-  `harness/playbooks/abandoned_bag.yaml`, read by the CLI (rejects unknown templates or slot
-  values), by the skill (rendered into it) and by the Stage C question generator.
-- Operator page: one static HTML page served locally that reads the case files and clip
-  registry: timeline, decisions, evidence clips (with box overlay), human-tap buttons that call
-  `human_answer`.
+Following an owner to other cameras needs a site file (`harness/sites/<site>.yaml`: zones,
+neighbouring cameras, walking times, clock offsets; for MEVA from its clip time table and KRTD
+files). Until then "where did they go" ends at the frame edge.
 
 ---
 
@@ -247,7 +153,7 @@ We integrate, we don't train. Licence checked 2026-12-01 (repo pages / GitHub AP
 | open-vocabulary check (optional) | OWLv2 base | Apache-2.0 (model card says research output) | only if COCO's bag classes miss airport luggage types in testing |
 | tracking (in camera) | **ByteTrack** (reference code or `supervision`'s implementation) | MIT | BoT-SORT (MIT) if camera motion / ID switches need it. BoxMOT is AGPL-3.0: not used. |
 | re-ID embeddings | **OSNet-AIN x1.0** from torchreid, MSMT17 weights | code MIT; MSMT17 is research-only | not Duke weights (DukeMTMC withdrawn). Re-ID accuracy measured on MEVID test (CC BY) before use. |
-| static-object trigger | code: bag track whose box centre moves < 5% of its size for ≥ 90 s and no person track within 2 box-widths for ≥ 60 s | ours | |
+| still objects | code: bag object (tracks at one spot, plus same-time duplicate boxes) whose centre stays within 25% of its size for ≥ 90 s; one case per spot per clip; not a case when it sits inside a person box above their feet ≥ 90% of its still time (`pipe.on_person`); there from the start at the spot of a case in the camera's previous clip → noted on that case (`continues_in`), no new case | ours | see decisions log 2026-12-08, 2026-12-11 run 5 |
 | index | SQLite (tracks, zones, times) + NumPy embedding matrix per camera-hour | – | cosine search is enough at demo scale |
 
 Open: COCO class ids for backpack / handbag / suitcase are read from the model config at
@@ -414,6 +320,113 @@ needs s / step ≤ ~170 to fit in two 12 h sessions.
 
 ## Decisions log
 
+- **2026-12-16 (run 6: operator review of run 5, 20 cases)** Findings: 11 cases boxed part of a
+  seated person (hooded man on G331 in three clips, the man in the beanie in three, torsos, legs) and
+  the model called most of them a bag (T1 0.84-0.99), so T1 cannot reject them; the same object got a
+  case in each clip it sits in (15-10 `b1073` = 15-15 `b1`); bags on the floor with nobody at them were
+  ATTENDED because "with it" was within half a person's height (a seated person a step away counted);
+  school G330 `b2` (03-12) escalated low although a person sits with it, because with an arrival time only
+  a carrier was looked for. Changes: (1) objects inside a person box above their feet ≥ 90% of their
+  still time are not cases (`pipe.on_person`, logged); (2) one case per spot per clip; an object there
+  from the start at the spot of a not-taken case in the previous clip of the camera is noted on that
+  case; (3) "with it" = box covers ≥ 20% of the object or bottom edge within 0.2 of their height of its
+  base; (4) nobody seen bringing it → the people sitting with it then are the owners (`keepers`).
+  Not fixed: a bag worn by a man the detector never boxes (15-15 `b5`) is still a case.
+
+- **2026-12-11 (run 5, redesign: owner-centred, SAM 2, automated)** Review of run 4: questions in one case
+  were about different things (the bag, a passer-by, another passer-by; in `b1225` a woman walking
+  behind the desk). Root causes, all general: (1) identities came from ByteTrack at 10 fps, which
+  splits bags into dozens of tracks and swaps people; (2) "with the bag" was 2D box geometry, so
+  strangers in front, behind or beside it counted and the owner did not; (3) the LLM investigator
+  chose whom to ask about; (4) per-video patches on top (held share, weak person boxes, ±1 s,
+  covers_bag, T1/repeat guards, R1b/R1c, the run-3 R3). All removed. New design: every still object
+  is a case; arrival and removal from the spot's pixels; owner = the person SAM 2 sees carrying it
+  there (or holding it at the start); abandoned = that owner away 60 s; strangers never count; the
+  stages run as code; static report instead of the local server. SAM 2.1 tiny via `transformers`
+  (~0.7 s/frame on MPS), used only on short windows and to follow one owner. Objects there from the
+  start: anyone sitting with it in its first 10 s may own it, so it counts as left only when all of
+  them have left. MLX and MPS caches are cleared after each call (the process otherwise grew to 17 GB).
+  Result on 15 clips (70 min): 53 still objects → 10 FALSE_ALARM, 34 ATTENDED, 9 ESCALATE (4 medium,
+  5 low). `b1225` (the labelled abandonment): owner = the woman SAM 2 follows carrying it in, leaves at
+  the right edge at 192 s, ESCALATE medium. `b697` (hood) and `b85`: ATTENDED. Known wrong:
+  15-15 `b5` (a backpack worn by a man the detector never boxes; the people boxed beside him all leave)
+  ESCALATE medium. T6 is rarely confident on these owners. Not yet: other cameras.
+
+- **2026-12-11 (run 4: fixed bag box, weak person boxes, watch guards)** Review of run 3.
+  `b85`: T1 at 15-19 s fell in a 15 s detection gap, so the clip showed a box carried over from a
+  wide 10.4 s detection (suitcase plus what a passer-by held); the man standing in front of it (p36)
+  was missed by the feet distance. `b1225`: the T5 re-ask moved the window by 0.4 s (same clip twice).
+  `b697`: the hooded seated man is a person box ≥ 0.5 in only 15% of the frames where his hood is a
+  "backpack"; on the same 230-234 s, T1 says bag 0.53 on the hood box and another object 0.83 on his
+  person box, so the box, not the model, is wrong. Changes: the bag uses one fixed (median) box at
+  every detection time; `watch` refuses T1 on a bag window detected < 50% and a repeat of the same
+  question/target on a window overlapping ≥ 80%; `near_bag` also lists people whose box covers the
+  bag; the index keeps untracked person boxes at 0.3-0.5 (`weak_persons`, detector re-run on all 15
+  clips); the held check counts them within ±1 s and needs ≥ 60% (b697 74%, b85 50%, b1225 9%;
+  thin margin, tuned on these cases); R1c. Result: 2 cases. `b1225` ESCALATE medium (owner p307,
+  T5 0.59 not confident; repeat re-asks refused). `b85` ESCALATE low (T1 0.98 at 172-176 s, p36
+  leans "puts it down" 0.60 on one window, p32 unclear). Run-3 cases archived to `cases_run3/`.
+- **2026-12-10 (run 3: T5 windows, owner search at footage start)** Review of run 2. `b1225`:
+  T5 on the owner over 186-192 s said "keeps carrying it" 0.98, but p307's track is only
+  187.8-191.1 s, so half the clip was a box with nobody in it. `watch` now cuts a person window
+  to the track's own time; INVESTIGATOR.md says to centre T5 on the closest approach (about 3 s, as
+  in training). Result: "puts it down" 0.59 / 0.57 (not confident, "picks it up" second), no longer
+  wrong. A tight 3 s T5 on passer-by p341 said "puts it down" 0.74 although nothing new appears
+  (the 8 s window said "keeps carrying" 0.998): short windows next to a bag on the floor lean to
+  "puts it down", so geometry (bag there before the person) overrides. `b85`: R3 skipped all owner
+  steps for a bag there at the start; now it still T5s the people near it at `first_seen`: p36
+  walks off with their own things (0.98), p32 is unclear (0.41) and stays a possible owner.
+  Run-2 cases archived to `cases_run2/`, `clips_run2/`.
+- **2026-12-10 (run 2: trigger fixes)** After the operator review of run 1. Trigger: (1) skip bag
+  objects whose box is ≥ 50% inside a person box in ≥ 50% of their boxes (`HELD_IN`,
+  `HELD_SHARE`): run 1's `b1124`, `b1073`, `b1100`, `b55` were 100% inside, `b1135` 79%,
+  `b1225` 1%; 40 objects skipped across the 15 clips. (3) Two bag tracks that exist at the same
+  time and share ≥ 50% of the smaller box are one object (`SAME_OBJ`), and tools draw one box per
+  moment (highest score). (4) `first_seen` and `present_at_start` (first 15 s) go in the case;
+  `timesearch` removed. (5) R1b. Result: 9 cases → 3. `b1225` ESCALATE medium (same owner,
+  `p307`); `b85` (suitcase there before the footage) ESCALATE low under the new R3; `b697` (a
+  man's chest boxed as a backpack; the person detector mostly misses him, so (1) can't catch it)
+  closed FALSE_ALARM by R1b (T1 0.65, 0.53).
+  Tried and reverted: (2) "attended" by gap between the bag box and person boxes (in person
+  heights) instead of feet-to-bag-centre in bag widths. It made `b1225` never fire: a stranger
+  (`p172`) sits on the bench beside the bag the whole time. "Owner sitting next to their bag" and
+  "stranger sitting next to a left bag" look the same by distance; (1) already covers the owner
+  case (her box contains her bag). A same-spot merge by box containment without the same-time
+  condition was also reverted: it chained `b1225` onto 138 tracks back to 0 s.
+  Still open: the jacket-type box (detector boxes part of an object COCO has no class for):
+  SAM 2 box refinement if it matters again; T5 still unreliable; tuned on one positive.
+- **2026-12-10 (first end-to-end run, 9 MEVA cases, `stageC_ep1`)** Investigator (Claude Code,
+  text only) ran all 9 cases through the CLI with `python -m harness serve` holding the model; an
+  operator page (`harness/operator.html`, served by `serve` at `/`) shows the cases live.
+  Results: `b1225` (MEVA's only `person_abandons_package`) → ESCALATE medium, owner `p307` who
+  leaves the frame right at 191 s (matches the label). Other 8: 2 ATTENDED, 2 ESCALATE low
+  (person stood ~2 widths away for ~60 s then left), 1 ESCALATE low with a human tap (object kind
+  unclear), 3 ESCALATE medium (owner unknown, R3). Model ~8-40 s per `watch` call.
+  Problems found, not yet fixed:
+  - `timesearch` is unusable: T3 says "a bag is there" (p 0.81-0.87) on the empty spot before the
+    put-down, so the search ran to t_lo (121 s vs the true 188 s). T4 ("a person puts it down",
+    0.995) and the tracker (bag first at 188.7 s) were right. T3 needs negatives (empty spot,
+    bag not yet there) in Stage C, or S2 should use the bag track's first time from code.
+  - T5 is rarely confident (6 of 8 asks < 0.80) and once confidently wrong (`p307` "keeps
+    carrying it", 0.98, while putting the bag down). Owners were picked by geometry.
+  - Attended radius 2.0 is too tight at a bus stop: people waiting with their bag stand at
+    2.0-2.8 widths (`b1100`, `b55`, `b1135`), which fires the trigger and defeats R2.
+  - R3 escalates every case whose owner the tracker never saw near the bag (3 of 9), and MEVA
+    labels none of them: likely false alarms. Needs a lower risk or an operator tap instead.
+  - Owners split into many short person tracks (`b697`: `p307`, `p322`, `p351`-`p370`); no tool
+    links them yet.
+  - `near_bag` / `track_show` write no timeline entry, so geometry-based decisions cite a
+    `subject_set` entry instead.
+  - Fixed: `case_list` crashed on macOS `._*.json` sidecar files on the external drive.
+- **2026-12-08 (S0 trigger)** Still tolerance 0.1 → 0.25 of the bag's box size (`STILL_FRAC`
+  0.125); a person counts as attending only after ≥ 3 s inside the attended radius
+  (`ATTEND_MIN_S`). Why: 15 MEVA clips gave 0 cases; MEVA's only `person_abandons_package`
+  (`2018-03-15.15-15-00.15-20-00.bus.G331`, bag left at 188 s) was tracked (`b1225`) but was still
+  only 53 s at 0.1 (overlapping duplicate bag tracks jitter > 8 px) and alone only 28 s (five
+  passers-by inside the radius for 0.4-1.9 s each). Then still = ≥ 95 % of boxes within the
+  tolerance (`STILL_IN`), not all: a few stray duplicate boxes 24-26 px off still failed it.
+  Tuned on that single positive. Result on 15 clips: 9 cases; `b1225` fires at 297 s; none of
+  the other 8 lies near a MEVA object label (unverified, not proven false).
 - **2026-12-01 (Stage C pipeline)**
   - Playbook v1: T2 and T10 retired; T5 options are actions only; T8 is in / out; colour
     vocabulary gains "pink or purple". Why: MEVA boxes exist only during annotated activities,

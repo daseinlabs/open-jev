@@ -1,24 +1,20 @@
 # Abandoned-bag playbook (docs/harness-plan.md §1). One source of truth for the question
-# templates: the harness CLI validates against it, the investigator skill renders it, and Stage C
-# generates its training and eval questions from it (video_train/cctv_data.py), word for word.
+# templates: the harness (harness/investigate.py) asks them, and Stage C generates its training
+# and eval questions from it (video_train/cctv_data.py), word for word. The harness uses T1, T4,
+# T5 and T6; the other templates are kept for Stage C.
 #
 # Every template asks about the boxed target only and ends with `unclear`. Options are shown
 # in this order, lettered A, B, C ... Slots ({zone}, {upper} ...) come from the camera map or the
 # vocabularies below, never free text.
 #
-# v1 (2026-12-01): T2 (attended) and T10 (return to bag) are retired. MEVA boxes exist only
-# during annotated activities, so "walks away / stays / comes back" is decided by PIPE + code
-# (track distance to the bag over time), confirmed by T5. See the plan's decisions log.
+# v1 (2026-12-01): T2 (attended) and T10 (return to bag) are retired: "walks away / stays /
+# comes back" is decided in code (SAM 2 follows the owner), not asked.
 
 playbook: abandoned_bag
 version: 1
 tau: 0.80            # use an answer only if its top option is not `unclear` and p >= tau
-max_watch_calls: 40
-max_open_branches: 3
-attended_radius_boxes: 2.0   # code: a person within 2 bag-box widths attends the bag
-static_s: 90                 # PIPE trigger: bag static this long
-unattended_s: 60             # ... with nobody within the radius this long
-return_window_s: {facility: 600, shop: 900}
+static_s: 90                 # PIPE: an object still this long is a case
+unattended_s: 60             # the owner away from it this long -> left behind
 
 templates:
   T1:
@@ -87,16 +83,13 @@ vocab:
   carry: ["nothing", "a backpack", "a handbag or shoulder bag", "a suitcase or rolling bag", "another object"]
   headwear: ["none", "a hat or cap", "a hood", "a headscarf"]
 
-# Decision rules (the investigator applies them; code enforces the limits above).
+# Decision rules, applied in this order by harness/investigate.py (code, not a model or an LLM).
+# "Owner" = the person SAM 2 sees carrying the object to its spot, or, for an object there from the
+# start, the person who stays with it then. Strangers near the object never count.
 rules:
-  R1: "T1 = another object -> close FALSE_ALARM"
-  R2: "a person stays within attended_radius_boxes of the bag (code), and T5 on them is not 'puts it down' then leaving -> close ATTENDED"
-  R3: "T4 = already there and timesearch reaches the start of retained footage, or no person track at the appearance time -> ESCALATE medium (owner unknown)"
-  R4: "T5 = hands it to another person -> the receiver becomes the new owner subject"
-  R5: "T7 = does not match -> drop the candidate; matches -> keep; >= 2 kept after a distinguishing T6 -> human tap"
-  R6: "owner's track ends at a zone of kind facility/shop (code) and T8 = goes in -> LOW_RISK_PENDING with return_window_s"
-  R7: "owner sighting back at the bag (code) and T5 = picks it up -> close RESOLVED_OWNER_RETURNED"
-  R8: "owner crosses a one_way edge towards landside -> ESCALATE high"
-  R9: "no candidate survives within the walking window + 60 s slack -> ESCALATE medium (owner lost)"
-  R10: "a condition expires -> ESCALATE medium"
-  R11: "another person picks the bag up (T5 = picks it up, person is not the owner) -> ESCALATE high"
+  R1: "T1 = another object (confident) -> FALSE_ALARM"
+  R2: "no owner on camera (nobody brings it, nobody stays with it at the start) -> ESCALATE low"
+  R3: "owner never away from it for unattended_s -> ATTENDED"
+  R4: "owner away for unattended_s, object still there -> ESCALATE medium, with where the owner went"
+  R5: "object taken by someone whose T6 description matches the owner's -> RESOLVED_OWNER_RETURNED"
+  R6: "object taken by someone who does not match the owner -> ESCALATE high"
