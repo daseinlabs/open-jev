@@ -351,3 +351,5 @@ The offline tests use a tiny randomly initialized Gemma model to compare cached,
 padded scoring with full re-encoding, including sliding-window attention, multiple
 batch sizes, normalization, and repeated requests. CI runs them on Windows, Linux,
 and macOS. Actual GPU availability and throughput must be checked on your hardware.
+
+Built by [Parsec](https://parseclab.ai) (Dasein Labs) · [Surya Ganesh](https://subygan.com/about/)
