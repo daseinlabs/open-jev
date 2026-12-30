@@ -113,13 +113,13 @@ def vector(limit):
         print("vector", n + 1, "/", len(vids), flush=True)
 
 
-def report(ours, base):
+def report(ours=None, base=None):
     from video_train import storage
     rows = defaultdict(dict)
     for c, f in (("ours", ours), ("base", base)):
-        for r in map(json.loads, open(f)):
+        for r in map(json.loads, open(f)) if f else ():
             rows[c][key(r)] = r
-    for r in map(json.loads, open(storage.path("vdm", "pilot", "crash_controls.jsonl"))):
+    for r in map(json.loads, open(path(None))):
         rows[r["cond"]][key(r)] = r
     qs = [r for _, rs in dev(None) for r in rs]
     assert all(key(r) in rows[c] for c in COLS for r in qs), {c: len(rows[c]) for c in COLS}
