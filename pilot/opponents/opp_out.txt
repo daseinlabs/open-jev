@@ -1,0 +1,12 @@
+vector search (SigLIP2, clip vs text)      AUC 0.567 [0.45,0.68]  acc 55.2% [48%,62%]
+vm classifier, 300 simulated clips         AUC 0.833 [0.74,0.92]  acc 74.0% [66%,82%]
+vm classifier, 40 real clips               AUC 0.907 [0.84,0.96]  acc 79.2% [71%,86%]
+vm classifier, simulated + 40 real         AUC 0.882 [0.81,0.95]  acc 84.4% [77%,91%]
+vm classifier, ~117 real clips, same tasks AUC 0.972 [0.94,0.99]  acc 88.5% [82%,95%]
+dino classifier, 300 simulated clips       AUC 0.518 [0.40,0.64]  acc 56.2% [47%,66%]
+dino classifier, 40 real clips             AUC 0.826 [0.74,0.90]  acc 67.7% [59%,76%]
+dino classifier, simulated + 40 real       AUC 0.703 [0.59,0.80]  acc 57.3% [50%,65%]
+dino classifier, ~117 real clips, same tasks AUC 0.959 [0.91,0.99]  acc 87.5% [81%,94%]
+vm classifier, tested on a task it never saw AUC 0.802 [0.71,0.88]  acc 67.7% [59%,76%]
+dino classifier, tested on a task it never saw AUC 0.671 [0.56,0.77]  acc 59.4% [50%,68%]
+clips 300 40 96
