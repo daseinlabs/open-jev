@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video decision demo</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f6e9e3);--soft:light-dark(#5b4a45,#c9b3aa);--panel:light-dark(#fff5f1,#2a201c);--line:light-dark(#d9b5aa,#55423a);--ours:light-dark(#0d7680,#4fc0c9);--bad:light-dark(#990f3d,#ff8fa9);--other:light-dark(#b59a91,#8b746a)}
+*{box-sizing:border-box;min-width:0}html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2{font-weight:800;line-height:1.07;margin:0 0 14px;text-wrap:balance}h1{font-size:clamp(32px,5vw,52px);max-width:19ch}h2{font-size:clamp(25px,3.4vw,36px)}
+h3{font-size:18px;line-height:1.3;margin:0 0 12px}p{max-width:68ch;margin:0 0 14px}.soft{color:var(--soft);font-size:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.6em;gap:12px;align-items:center;padding:7px 0;font-size:15px;line-height:1.25}
+.track{position:relative;height:22px;background:color-mix(in srgb,var(--line) 45%,transparent)}.fill{height:100%;background:var(--other)}.us .fill{background:var(--ours)}.us{font-weight:700}
+.guess{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--ink)}.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.alt{background:var(--panel)}.nums{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+button{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);min-height:44px;min-width:44px;padding:8px 14px;cursor:pointer;text-align:left}
+button:focus-visible{outline:3px solid var(--ours);outline-offset:2px}.nums button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+video{width:100%;max-height:440px;background:#000;display:block}
+.opts{display:grid;gap:8px;margin:0 0 14px}.opts button{width:100%;background:var(--bg);display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between}
+.opts button.right{border:2px solid var(--ours)}.opts button.mine{box-shadow:inset 5px 0 var(--ink)}.opts button:disabled{cursor:default;opacity:1;color:inherit}
+.tag{font-size:13px;font-weight:700}.tag.ok{color:var(--ours)}.tag.no{color:var(--bad)}
+ul{padding-left:1.1em;max-width:72ch;margin:0}li{margin:0 0 10px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.4em;gap:9px;font-size:14px}}
+</style></head><body>
+<section class="band"><div class="in two"><div><h1 id="title"></h1><p id="lead"></p><p class="soft" id="lead-note"></p></div>
+<div><h3>Crash questions answered correctly</h3><div id="crash-bars"></div><p class="soft">Dashed line: average score from guessing.</p></div></div></section>
+<section class="band alt"><div class="in"><h2>Crash clips: answer before the model does</h2><p class="soft" id="crash-rule"></p><div id="crash-demo"></div></div></section>
+<section class="band"><div class="in two"><div><h2>Robots: did it do the job?</h2><p id="robot-lead"></p><p class="soft" id="robot-note"></p></div>
+<div><h3>Robot attempts judged correctly</h3><div id="robot-bars"></div><p class="soft">Dashed line: guessing. Accuracy is averaged over successes and failures.</p></div></div></section>
+<section class="band alt"><div class="in"><h2>Robot clips: success or failure?</h2><p class="soft" id="robot-rule"></p><div id="robot-demo"></div></div></section>
+<section class="band"><div class="in"><h2>What this does not show</h2><ul id="limits"></ul></div></section>
+<script src="data.js"></script><script>{
+const $=id=>document.getElementById(id),el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e},pct=x=>(100*x).toFixed(1)+'%';
+for(const[k,v]of Object.entries(DEMO.text))$(k).textContent=v;
+for(const t of DEMO.limits)$('limits').append(el('li','',t));
+const bars=(id,rows,guess)=>{for(const r of rows){const d=el('div','bar'+(r.us?' us':'')),t=el('div','track'),f=el('div','fill'),g=el('div','guess');f.style.width=pct(r.v);g.style.left=pct(guess);t.append(f,g);d.append(el('span','',r.name),t,el('b','',pct(r.v)));$(id).append(d)}};
+bars('crash-bars',DEMO.crash_bars,DEMO.chance);bars('robot-bars',DEMO.robot_bars,.5);
+const demo=(id,items)=>{const nav=el('div','nums'),box=el('div','two');$(id).append(nav,box);
+const show=i=>{const x=items[i];[...nav.children].forEach((b,j)=>b.setAttribute('aria-pressed',j==i));box.textContent='';
+const v=el('video');v.src=x.clip;v.controls=v.muted=v.loop=v.playsInline=true;v.autoplay=true;
+const side=el('div'),o=el('div','opts'),note=el('p','soft','Pick an answer to see what each method chose.');side.append(el('h3','',x.question),o,note);
+x.options.forEach((t,k)=>{const b=el('button');b.append(el('span','',t));b.onclick=()=>{[...o.children].forEach((c,n)=>{c.disabled=true;
+if(n==x.answer){c.classList.add('right');c.append(el('span','tag ok','Correct answer'))}
+if(n==k)c.classList.add('mine');const who=Object.entries(x.picks).filter(([,p])=>p==n).map(([w])=>w);if(n==k)who.unshift('You');
+if(who.length)c.append(el('span','tag '+(n==x.answer?'ok':'no'),who.join(', ')))});note.textContent=x.note||''};o.append(b)});box.append(v,side)};
+items.forEach((x,i)=>{const b=el('button','',i+1);b.setAttribute('aria-label','Clip '+(i+1));b.onclick=()=>show(i);nav.append(b)});show(0)};
+demo('crash-demo',DEMO.crash);demo('robot-demo',DEMO.robot)}
+</script></body></html>
