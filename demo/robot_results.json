@@ -1,0 +1,1634 @@
+[
+{
+"id": "yn040",
+"success": false,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.0001,
+"ours": 0.1044
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": false,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn041",
+"success": false,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.9743,
+"ours": 0.8543
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": false,
+"classifier_new": true,
+"classifier": false
+}
+},
+{
+"id": "yn042",
+"success": false,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.0001,
+"ours": 0.0809
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": false,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn043",
+"success": false,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.0,
+"ours": 0.1327
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn044",
+"success": false,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.0007,
+"ours": 0.1352
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn045",
+"success": false,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.0002,
+"ours": 0.132
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": false,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn046",
+"success": false,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.4003,
+"ours": 0.5232
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": false,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn047",
+"success": false,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.5165,
+"ours": 0.6198
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": false,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn048",
+"success": true,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.5328,
+"ours": 0.6463
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn049",
+"success": true,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.9998,
+"ours": 0.6797
+},
+"say": {
+"base": true,
+"ours": false,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn050",
+"success": true,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.9997,
+"ours": 0.9235
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": false,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn051",
+"success": true,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.146,
+"ours": 0.5168
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn052",
+"success": true,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.9985,
+"ours": 0.8815
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": false,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn053",
+"success": true,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.9812,
+"ours": 0.8861
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn054",
+"success": true,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.9985,
+"ours": 0.8281
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn055",
+"success": true,
+"task": "InsertCylinder",
+"q": "The robot arm was told: \"Insert the cylinder into the middle hole of the shelf.\" Does it succeed?",
+"p": {
+"base": 0.9886,
+"ours": 0.7131
+},
+"say": {
+"base": true,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn056",
+"success": false,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.0004,
+"ours": 0.1417
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn057",
+"success": false,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.0001,
+"ours": 0.3892
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn058",
+"success": false,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.0009,
+"ours": 0.529
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn059",
+"success": false,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.0015,
+"ours": 0.5656
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn060",
+"success": false,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.0013,
+"ours": 0.4964
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn061",
+"success": false,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.0002,
+"ours": 0.0892
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn062",
+"success": false,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.0012,
+"ours": 0.4101
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn063",
+"success": false,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.0016,
+"ours": 0.4012
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn064",
+"success": true,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.9676,
+"ours": 0.9786
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn065",
+"success": true,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.995,
+"ours": 0.9756
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn066",
+"success": true,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.753,
+"ours": 0.9729
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn067",
+"success": true,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.988,
+"ours": 0.9806
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn068",
+"success": true,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.9997,
+"ours": 0.9879
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn069",
+"success": true,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.3781,
+"ours": 0.9365
+},
+"say": {
+"base": false,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn070",
+"success": true,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.9998,
+"ours": 0.9772
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn071",
+"success": true,
+"task": "PickCubeInBox",
+"q": "The robot arm was told: \"Put the red cube in the box.\" Does it succeed?",
+"p": {
+"base": 0.9973,
+"ours": 0.9623
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn072",
+"success": false,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0199,
+"ours": 0.2985
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn073",
+"success": false,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0035,
+"ours": 0.2629
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn074",
+"success": false,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0051,
+"ours": 0.5694
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn075",
+"success": false,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0044,
+"ours": 0.2553
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn076",
+"success": false,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0153,
+"ours": 0.3208
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn077",
+"success": false,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0388,
+"ours": 0.4293
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn078",
+"success": false,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9226,
+"ours": 0.8102
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn079",
+"success": false,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0241,
+"ours": 0.4755
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn080",
+"success": true,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9804,
+"ours": 0.6404
+},
+"say": {
+"base": true,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn081",
+"success": true,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9768,
+"ours": 0.7992
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn082",
+"success": true,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.5025,
+"ours": 0.771
+},
+"say": {
+"base": false,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn083",
+"success": true,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9625,
+"ours": 0.8591
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn084",
+"success": true,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9711,
+"ours": 0.852
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn085",
+"success": true,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.981,
+"ours": 0.8048
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn086",
+"success": true,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.989,
+"ours": 0.879
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn087",
+"success": true,
+"task": "PullCube",
+"q": "The robot arm was told: \"Pull the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9763,
+"ours": 0.8706
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn088",
+"success": false,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.9573,
+"ours": 0.8423
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn089",
+"success": false,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.0525,
+"ours": 0.5394
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": false,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn090",
+"success": false,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.0024,
+"ours": 0.1358
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn091",
+"success": false,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.2227,
+"ours": 0.8098
+},
+"say": {
+"base": false,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn092",
+"success": false,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.2704,
+"ours": 0.6779
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn093",
+"success": false,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.0562,
+"ours": 0.4966
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn094",
+"success": false,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.0517,
+"ours": 0.6386
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": false,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn095",
+"success": false,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.1696,
+"ours": 0.6296
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn096",
+"success": true,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.9542,
+"ours": 0.783
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn097",
+"success": true,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.8583,
+"ours": 0.7581
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn098",
+"success": true,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.7309,
+"ours": 0.6731
+},
+"say": {
+"base": true,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn099",
+"success": true,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.955,
+"ours": 0.765
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn100",
+"success": true,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.8151,
+"ours": 0.782
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn101",
+"success": true,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.8971,
+"ours": 0.7446
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn102",
+"success": true,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.8744,
+"ours": 0.7383
+},
+"say": {
+"base": true,
+"ours": false,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn103",
+"success": true,
+"task": "PullCubeByTool",
+"q": "The robot arm was told: \"Use the L-shaped tool to pull the cube back.\" Does it succeed?",
+"p": {
+"base": 0.9429,
+"ours": 0.7467
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn104",
+"success": false,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0014,
+"ours": 0.2961
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn105",
+"success": false,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.006,
+"ours": 0.3781
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": false,
+"classifier_new": true,
+"classifier": false
+}
+},
+{
+"id": "yn106",
+"success": false,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0031,
+"ours": 0.1934
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": false,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn107",
+"success": false,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0036,
+"ours": 0.3435
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn108",
+"success": false,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0039,
+"ours": 0.3127
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": true,
+"classifier": false
+}
+},
+{
+"id": "yn109",
+"success": false,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.1652,
+"ours": 0.6402
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn110",
+"success": false,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.0022,
+"ours": 0.3239
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn111",
+"success": false,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9703,
+"ours": 0.8827
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": false,
+"classifier_new": true,
+"classifier": false
+}
+},
+{
+"id": "yn112",
+"success": true,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9913,
+"ours": 0.9193
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn113",
+"success": true,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9883,
+"ours": 0.8778
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn114",
+"success": true,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9812,
+"ours": 0.9178
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": false,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn115",
+"success": true,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9817,
+"ours": 0.9046
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": false,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn116",
+"success": true,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9951,
+"ours": 0.9436
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn117",
+"success": true,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9896,
+"ours": 0.9446
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn118",
+"success": true,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9967,
+"ours": 0.934
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": false,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn119",
+"success": true,
+"task": "PushCube",
+"q": "The robot arm was told: \"Push the cube to the target position.\" Does it succeed?",
+"p": {
+"base": 0.9565,
+"ours": 0.9281
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": false,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn120",
+"success": false,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0015,
+"ours": 0.2364
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn121",
+"success": false,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0021,
+"ours": 0.2846
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn122",
+"success": false,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0004,
+"ours": 0.1339
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn123",
+"success": false,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0002,
+"ours": 0.1278
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn124",
+"success": false,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0029,
+"ours": 0.2744
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn125",
+"success": false,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0002,
+"ours": 0.1357
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn126",
+"success": false,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0012,
+"ours": 0.083
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn127",
+"success": false,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.004,
+"ours": 0.2882
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": true,
+"classifier": true
+}
+},
+{
+"id": "yn128",
+"success": true,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.1708,
+"ours": 0.8704
+},
+"say": {
+"base": false,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn129",
+"success": true,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0655,
+"ours": 0.8671
+},
+"say": {
+"base": false,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn130",
+"success": true,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.5465,
+"ours": 0.9177
+},
+"say": {
+"base": false,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn131",
+"success": true,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0127,
+"ours": 0.8173
+},
+"say": {
+"base": false,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn132",
+"success": true,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.5442,
+"ours": 0.8847
+},
+"say": {
+"base": false,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn133",
+"success": true,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0389,
+"ours": 0.772
+},
+"say": {
+"base": false,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+},
+{
+"id": "yn134",
+"success": true,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.0246,
+"ours": 0.7404
+},
+"say": {
+"base": false,
+"ours": false,
+"vector": true,
+"classifier_new": false,
+"classifier": false
+}
+},
+{
+"id": "yn135",
+"success": true,
+"task": "StackCube",
+"q": "The robot arm was told: \"Stack the red cube on the green cube.\" Does it succeed?",
+"p": {
+"base": 0.9417,
+"ours": 0.9275
+},
+"say": {
+"base": true,
+"ours": true,
+"vector": true,
+"classifier_new": false,
+"classifier": true
+}
+}
+]

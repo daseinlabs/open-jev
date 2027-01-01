@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Video decision demo</title>
+<title>Robot success checks</title>
+<meta name="claude:search" content="Demo page comparing general video models with a trained classifier and vector search at judging whether a robot arm did its task. Viewers play short clips, answer yes or no, then see what each method said. Bar charts on a pink ground, with limits listed at the end.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f6e9e3);--soft:light-dark(#5b4a45,#c9b3aa);--panel:light-dark(#fff5f1,#2a201c);--line:light-dark(#d9b5aa,#55423a);--ours:light-dark(#0d7680,#4fc0c9);--bad:light-dark(#990f3d,#ff8fa9);--other:light-dark(#b59a91,#8b746a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif}
 .band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
@@ -10,7 +12,7 @@ h1,h2{font-weight:800;line-height:1.07;margin:0 0 14px;text-wrap:balance}h1{font
 h3{font-size:18px;line-height:1.3;margin:0 0 12px}p{max-width:68ch;margin:0 0 14px}.soft{color:var(--soft);font-size:14px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);align-items:start}
 .bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.6em;gap:12px;align-items:center;padding:7px 0;font-size:15px;line-height:1.25}
-.track{position:relative;height:22px;background:color-mix(in srgb,var(--line) 45%,transparent)}.fill{height:100%;background:var(--other)}.us .fill{background:var(--ours)}.us{font-weight:700}
+.track{position:relative;height:22px;background:color-mix(in srgb,var(--line) 45%,transparent)}.fill{height:100%;background:var(--other)}.us .fill{background:var(--ours)}.us{font-weight:700}h2+h3{margin-top:4px}
 .guess{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--ink)}.bar b{text-align:right;font-variant-numeric:tabular-nums}
 .alt{background:var(--panel)}.nums{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
 button{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);min-height:44px;min-width:44px;padding:8px 14px;cursor:pointer;text-align:left}
@@ -19,22 +21,32 @@ video{width:100%;max-height:440px;background:#000;display:block}
 .opts{display:grid;gap:8px;margin:0 0 14px}.opts button{width:100%;background:var(--bg);display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between}
 .opts button.right{border:2px solid var(--ours)}.opts button.mine{box-shadow:inset 5px 0 var(--ink)}.opts button:disabled{cursor:default;opacity:1;color:inherit}
 .tag{font-size:13px;font-weight:700}.tag.ok{color:var(--ours)}.tag.no{color:var(--bad)}
-ul{padding-left:1.1em;max-width:72ch;margin:0}li{margin:0 0 10px}
+a{color:inherit}ul{padding-left:1.1em;max-width:72ch;margin:0}li{margin:0 0 10px}
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.4em;gap:9px;font-size:14px}}
 </style></head><body>
-<section class="band"><div class="in two"><div><h1 id="title"></h1><p id="lead"></p><p class="soft" id="lead-note"></p></div>
-<div><h3>Crash questions answered correctly</h3><div id="crash-bars"></div><p class="soft">Dashed line: average score from guessing.</p></div></div></section>
-<section class="band alt"><div class="in"><h2>Crash clips: answer before the model does</h2><p class="soft" id="crash-rule"></p><div id="crash-demo"></div></div></section>
-<section class="band"><div class="in two"><div><h2>Robots: did it do the job?</h2><p id="robot-lead"></p><p class="soft" id="robot-note"></p></div>
-<div><h3>Robot attempts judged correctly</h3><div id="robot-bars"></div><p class="soft">Dashed line: guessing. Accuracy is averaged over successes and failures.</p></div></div></section>
-<section class="band alt"><div class="in"><h2>Robot clips: success or failure?</h2><p class="soft" id="robot-rule"></p><div id="robot-demo"></div></div></section>
-<section class="band"><div class="in"><h2>What this does not show</h2><ul id="limits"></ul></div></section>
+<section class="band"><div class="in two"><div><h1>It can tell when a robot fails, with no robot training</h1>
+<p>A general video model watches the clip and answers one question: did the robot do what it was told? Ours judged 86% of 96 real attempts correctly and base Qwen 84%.</p>
+<p>A classifier trained on the same tasks did about as well. On a task it had never seen, it fell to 68%.</p>
+<p class="soft">The video models used 40 labelled clips, only to set the yes or no cutoff. With no labels and a plain 50% cutoff they scored 84% (ours) and 88% (base). The classifiers learned from about 115.</p></div>
+<div><h3>Robot attempts judged correctly</h3><div id="robot-bars"></div><p class="soft">Teal: general video models. Dashed line: guessing. Accuracy is averaged over successes and failures.</p></div></div></section>
+<section class="band alt"><div class="in"><h2>Judge a clip, then see what each method said</h2><p class="soft">Eight of the 96 clips, chosen by a fixed rule: six our model gets right and two it gets wrong, in mixed order.</p><div id="robot-demo"></div></div></section>
+<section class="band"><div class="in two"><div><h2>Why use a video decision model here</h2><ul>
+<li><b>It carries over to a new task.</b> With every method kept from seeing the task, our model beat the classifier by 18 points (95% range 7 to 28). Base Qwen beat it by 9 (0 to 19).</li>
+<li><b>Similarity is not enough.</b> Vector search scored 55%, close to guessing.</li>
+<li><b>It needs the whole clip.</b> From one middle frame, our model fell from 86% to 65%.</li>
+<li><b>The answer is a choice.</b> The model picks from a given list, so there is no free text to check, and it runs on a laptop.</li></ul></div>
+<div><h2>Where it falls short</h2><h3>Crash questions answered correctly</h3><div id="crash-bars"></div><p class="soft">1,000 reserved questions, scored once. Dashed line: guessing.</p></div></div></section>
+<section class="band alt"><div class="in"><h2>What this does not show</h2><ul>
+<li>Our own training does not help yet. It ties base Qwen on robots and loses to it on crashes.</li>
+<li>The model can tell that a robot failed, but not why. Naming the cause was no better than chance.</li>
+<li>96 clips of six tabletop tasks is a small test. Other robots and sites are untested.</li>
+<li>The classifier is a simple one on top of VideoMAE video features. A stronger specialist could score higher.</li>
+<li>Large cloud models were not tested and may be more accurate.</li></ul>
+<p class="soft" style="margin-top:20px">Clips: <a href="https://huggingface.co/datasets/MINT-SJTU/RoboFAC-dataset">RoboFAC dataset</a>, MIT licence.</p></div></section>
 <script src="data.js"></script><script>{
 const $=id=>document.getElementById(id),el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e},pct=x=>(100*x).toFixed(1)+'%';
-for(const[k,v]of Object.entries(DEMO.text))$(k).textContent=v;
-for(const t of DEMO.limits)$('limits').append(el('li','',t));
 const bars=(id,rows,guess)=>{for(const r of rows){const d=el('div','bar'+(r.us?' us':'')),t=el('div','track'),f=el('div','fill'),g=el('div','guess');f.style.width=pct(r.v);g.style.left=pct(guess);t.append(f,g);d.append(el('span','',r.name),t,el('b','',pct(r.v)));$(id).append(d)}};
-bars('crash-bars',DEMO.crash_bars,DEMO.chance);bars('robot-bars',DEMO.robot_bars,.5);
+bars('crash-bars',DEMO.crash_bars,DEMO.crash_chance);bars('robot-bars',DEMO.robot_bars,.5);
 const demo=(id,items)=>{const nav=el('div','nums'),box=el('div','two');$(id).append(nav,box);
 const show=i=>{const x=items[i];[...nav.children].forEach((b,j)=>b.setAttribute('aria-pressed',j==i));box.textContent='';
 const v=el('video');v.src=x.clip;v.controls=v.muted=v.loop=v.playsInline=true;v.autoplay=true;
@@ -44,5 +56,5 @@ if(n==x.answer){c.classList.add('right');c.append(el('span','tag ok','Correct an
 if(n==k)c.classList.add('mine');const who=Object.entries(x.picks).filter(([,p])=>p==n).map(([w])=>w);if(n==k)who.unshift('You');
 if(who.length)c.append(el('span','tag '+(n==x.answer?'ok':'no'),who.join(', ')))});note.textContent=x.note||''};o.append(b)});box.append(v,side)};
 items.forEach((x,i)=>{const b=el('button','',i+1);b.setAttribute('aria-label','Clip '+(i+1));b.onclick=()=>show(i);nav.append(b)});show(0)};
-demo('crash-demo',DEMO.crash);demo('robot-demo',DEMO.robot)}
+demo('robot-demo',DEMO.robot)}
 </script></body></html>
